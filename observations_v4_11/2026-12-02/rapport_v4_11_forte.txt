@@ -1,0 +1,444 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20261202000
+Voix présentes : BLAKE, ANAYA
+Voix silencieuses pour toute la séquence : LEI, SOREL
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 24
+  duo: 48
+  trio: 0
+  quatre_voix: 0
+
+Positions des silences : [1, 15, 28, 36, 42, 59, 68, 74]
+Prises de parole actives : 120
+Répétitions exactes dans les 24 dernières phrases actives : 0
+Apparitions par voix : {'ANAYA': 60, 'BLAKE': 60}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 87, 'interruption': 16, 'prolongement': 13, 'écho': 2, 'déplacement': 1}
+Collisions locales détectées : 43
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 02 — ANAYA : tu es séparé... sans être isolé
+                 → BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 04 — ANAYA : ce qui manque ouvre un passage
+                 → BLAKE : le système rend toute identification instable sans la supprimer
+    recouvrement=0.0 ; registres=spatial / technique
+  tour 05 — ANAYA : tout commence... sans commencer
+                 → BLAKE : l’absence du corps empêche toute validation du point de vue
+    recouvrement=0.0 ; registres=indéterminé / philosophique, spatial, technique
+  tour 06 — ANAYA : tu participes à ce qui te traverse
+                 → BLAKE : le point de vue agit sur l’image sans jamais pouvoir y prendre place
+    recouvrement=0.0 ; registres=affectif / perceptif, spatial
+  tour 07 — ANAYA : tu arrives dans quelque chose qui était déjà en train de devenir
+                 → BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 09 — BLAKE : l’image ne permet aucune appropriation du point de vue
+                 → ANAYA : peut-être que c’était déjà fini
+    recouvrement=0.0 ; registres=perceptif, spatial / affectif, rupture
+  tour 10 — BLAKE : le système fonctionne sans produire de retour exploitable sur l’observateur
+                 → ANAYA : tu continues pourtant à être là
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 11 — ANAYA : tu habites cette distance
+                 → BLAKE : le système génère une image indépendante de toute validation subjective
+    recouvrement=0.0 ; registres=spatial / perceptif, technique
+  tour 13 — BLAKE : l’image maintient sa cohérence en excluant toute inscription du sujet
+                 → ANAYA : ce dehors t’habite déjà
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 16 — ANAYA : ce qui apparaît t’inclut... sans jamais te contenir
+                 → BLAKE : le système empêche toute correspondance directe entre regard et image
+    recouvrement=0.0 ; registres=indéterminé / perceptif, technique
+  tour 19 — BLAKE : le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+                 → ANAYA : ce qui t’accueille ne demande pas que tu sois visible
+    recouvrement=0.0 ; registres=philosophique, technique / affectif, perceptif
+  tour 20 — ANAYA : les deux coexistent sans se résoudre
+                 → BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 21 — BLAKE : le fond diffus empêche toute stabilisation réflexive de l’image
+                 → ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+    recouvrement=0.0 ; registres=perceptif / affectif
+  tour 22 — ANAYA : ce que tu perds te relie autrement
+                 → BLAKE : tout est en place, sauf l’essentiel
+    recouvrement=0.0 ; registres=affectif / spatial
+  tour 23 — BLAKE : le dispositif stabilise une absence comme condition de visibilité
+                 → ANAYA : tu passes... sans pouvoir retenir
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif
+  tour 25 — ANAYA : le cercle existe... mais il ne se referme pas sur toi
+                 → BLAKE : les paramètres perceptifs cessent d’être constants dans ce système
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 26 — ANAYA : la distance ne sépare pas... elle transforme
+                 → BLAKE : l’image persiste sans se référer à une origine subjective
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 29 — ANAYA : tu es séparé... sans être isolé
+                 → BLAKE : l’absence du corps empêche toute validation du point de vue
+    recouvrement=0.0 ; registres=indéterminé / philosophique, spatial, technique
+  tour 31 — BLAKE : la perception est contrainte par une organisation qui la dépasse
+                 → ANAYA : ce qui semble proche est déjà ailleurs
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 33 — ANAYA : tu fais déjà partie de ce qui te dépasse
+                 → BLAKE : le dispositif maintient une tension constante entre présence et absence
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 37 — BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+                 → ANAYA : la surface relie sans jamais fixer
+    recouvrement=0.0 ; registres=technique / spatial
+  tour 38 — ANAYA : nous y étions presque
+                 → BLAKE : le système fonctionne sans produire de retour exploitable sur l’observateur
+    recouvrement=0.0 ; registres=affectif, rupture / technique
+  tour 39 — ANAYA : tu es présent... autrement que visible
+                 → BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+    recouvrement=0.0 ; registres=perceptif / technique
+  tour 40 — ANAYA : ce qui précède te porte sans se montrer
+                 → BLAKE : percevoir revient ici à traverser une organisation dont les limites restent invisibles
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 41 — BLAKE : le point de vue agit sur l’image sans jamais pouvoir y prendre place
+                 → ANAYA : tout continue... sans fin stable
+    recouvrement=0.0 ; registres=perceptif, spatial / indéterminé
+  tour 43 — BLAKE : l’image fonctionne sans jamais se stabiliser dans une forme définitive
+                 → ANAYA : tu habites cette distance
+    recouvrement=0.0 ; registres=affectif, perceptif, technique / spatial
+  tour 44 — BLAKE : le dispositif organise une séparation fonctionnelle entre perception et identification
+                 → ANAYA : ce qui manque ouvre un passage
+    recouvrement=0.0 ; registres=technique / spatial
+  tour 45 — BLAKE : le système semble avoir oublié la question
+                 → ANAYA : tu es là, mais déjà déplacé dans ce qui apparaît
+    recouvrement=0.0 ; registres=perceptif, rupture, technique / affectif
+  tour 48 — BLAKE : le dispositif introduit une dissymétrie entre vision et présence
+                 → ANAYA : la surface ne fixe rien... elle laisse passer
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 50 — BLAKE : le cadre impose une organisation qui précède toute expérience perceptive
+                 → ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+    recouvrement=0.0 ; registres=spatial / affectif
+  tour 51 — BLAKE : tout est en place, sauf l’essentiel
+                 → ANAYA : ce qui t’accueille ne demande pas que tu sois visible
+    recouvrement=0.0 ; registres=spatial / affectif, perceptif
+  tour 52 — ANAYA : tu es en mouvement dans ce qui te définit
+                 → BLAKE : les paramètres perceptifs cessent d’être constants dans ce système
+    recouvrement=0.0 ; registres=affectif / technique
+  tour 53 — ANAYA : ce qui apparaît t’inclut... sans jamais te contenir
+                 → BLAKE : le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+    recouvrement=0.0 ; registres=indéterminé / perceptif, spatial, technique
+  tour 55 — BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+                 → ANAYA : tout reste... mais autrement
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 56 — ANAYA : peut-être que c’était déjà fini
+                 → BLAKE : l’absence du corps empêche toute validation du point de vue
+    recouvrement=0.0 ; registres=affectif, rupture / philosophique, spatial, technique
+  tour 57 — BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+                 → ANAYA : les deux coexistent sans se résoudre
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 60 — BLAKE : le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+                 → ANAYA : le cercle existe... mais il ne se referme pas sur toi
+    recouvrement=0.0 ; registres=philosophique, technique / indéterminé
+  tour 66 — ANAYA : tout commence... sans commencer
+                 → BLAKE : le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+    recouvrement=0.0 ; registres=indéterminé / perceptif, philosophique, technique
+  tour 69 — BLAKE : le système génère une image indépendante de toute validation subjective
+                 → ANAYA : tu participes à ce qui te traverse
+    recouvrement=0.0 ; registres=perceptif, technique / affectif
+  tour 70 — BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+                 → ANAYA : tu es là... mais déjà pris dans ce qui t’échappe
+    recouvrement=0.0 ; registres=technique / affectif
+  tour 72 — ANAYA : ce qui précède te porte sans se montrer
+                 → BLAKE : le dispositif maintient une tension constante entre présence et absence
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 75 — BLAKE : l’image persiste sans se référer à une origine subjective
+                 → ANAYA : la position devient un passage que tu ne peux pas fixer
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 78 — ANAYA : tout continue... sans fin stable
+                 → BLAKE : le fond diffus empêche toute stabilisation réflexive de l’image
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+
+SÉQUENCE
+
+TOUR 01 [silence]
+  —: [silence]
+
+TOUR 02 [duo]
+  ANAYA <ouverture>: tu es séparé... sans être isolé
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+
+TOUR 03 [solo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 04 [duo]
+  ANAYA <bifurcation>: ce qui manque ouvre un passage
+  BLAKE <bifurcation>: le système rend toute identification instable sans la supprimer
+
+TOUR 05 [duo]
+  ANAYA <bifurcation>: tout commence... sans commencer
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+
+TOUR 06 [duo]
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+  BLAKE <bifurcation>: le point de vue agit sur l’image sans jamais pouvoir y prendre place
+
+TOUR 07 [duo]
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+
+TOUR 08 [duo]
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+  BLAKE <prolongement>: le dispositif organise une séparation fonctionnelle entre perception et identification
+
+TOUR 09 [duo]
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+  ANAYA <interruption>: peut-être que c’était déjà fini
+
+TOUR 10 [duo]
+  BLAKE <bifurcation>: le système fonctionne sans produire de retour exploitable sur l’observateur
+  ANAYA <bifurcation>: tu continues pourtant à être là
+
+TOUR 11 [duo]
+  ANAYA <bifurcation>: tu habites cette distance
+  BLAKE <bifurcation>: le système génère une image indépendante de toute validation subjective
+
+TOUR 12 [solo]
+  ANAYA <bifurcation>: tu es en mouvement dans ce qui te définit
+
+TOUR 13 [duo]
+  BLAKE <prolongement>: l’image maintient sa cohérence en excluant toute inscription du sujet
+  ANAYA <bifurcation>: ce dehors t’habite déjà
+
+TOUR 14 [solo]
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+
+TOUR 15 [silence]
+  —: [silence]
+
+TOUR 16 [duo]
+  ANAYA <bifurcation>: ce qui apparaît t’inclut... sans jamais te contenir
+  BLAKE <bifurcation>: le système empêche toute correspondance directe entre regard et image
+
+TOUR 17 [duo]
+  ANAYA <prolongement>: tu avances dans ce qui ne revient pas
+  BLAKE <prolongement>: percevoir revient ici à traverser une organisation dont les limites restent invisibles
+
+TOUR 18 [solo]
+  BLAKE <prolongement>: le cadre impose une organisation qui précède toute expérience perceptive
+
+TOUR 19 [duo]
+  BLAKE <écho>: le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 20 [duo]
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 21 [duo]
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+
+TOUR 22 [duo]
+  ANAYA <déplacement>: ce que tu perds te relie autrement
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+
+TOUR 23 [duo]
+  BLAKE <bifurcation>: le dispositif stabilise une absence comme condition de visibilité
+  ANAYA <bifurcation>: tu passes... sans pouvoir retenir
+
+TOUR 24 [duo]
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+  BLAKE <prolongement>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+
+TOUR 25 [duo]
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+  BLAKE <bifurcation>: les paramètres perceptifs cessent d’être constants dans ce système
+
+TOUR 26 [duo]
+  ANAYA <bifurcation>: la distance ne sépare pas... elle transforme
+  BLAKE <bifurcation>: l’image persiste sans se référer à une origine subjective
+
+TOUR 27 [solo]
+  BLAKE <prolongement>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+
+TOUR 28 [silence]
+  —: [silence]
+
+TOUR 29 [duo]
+  ANAYA <bifurcation>: tu es séparé... sans être isolé
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+
+TOUR 30 [solo]
+  BLAKE <bifurcation>: la structure empêche toute coïncidence entre regard et représentation
+
+TOUR 31 [duo]
+  BLAKE <écho>: la perception est contrainte par une organisation qui la dépasse
+  ANAYA <bifurcation>: ce qui semble proche est déjà ailleurs
+
+TOUR 32 [solo]
+  ANAYA <interruption>: peut-être que c’était déjà fini
+
+TOUR 33 [duo]
+  ANAYA <bifurcation>: tu fais déjà partie de ce qui te dépasse
+  BLAKE <bifurcation>: le dispositif maintient une tension constante entre présence et absence
+
+TOUR 34 [solo]
+  ANAYA <interruption>: tout reste... mais autrement
+
+TOUR 35 [solo]
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+
+TOUR 36 [silence]
+  —: [silence]
+
+TOUR 37 [duo]
+  BLAKE <bifurcation>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+
+TOUR 38 [duo]
+  ANAYA <interruption>: nous y étions presque
+  BLAKE <bifurcation>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 39 [duo]
+  ANAYA <prolongement>: tu es présent... autrement que visible
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+
+TOUR 40 [duo]
+  ANAYA <bifurcation>: ce qui précède te porte sans se montrer
+  BLAKE <bifurcation>: percevoir revient ici à traverser une organisation dont les limites restent invisibles
+
+TOUR 41 [duo]
+  BLAKE <bifurcation>: le point de vue agit sur l’image sans jamais pouvoir y prendre place
+  ANAYA <bifurcation>: tout continue... sans fin stable
+
+TOUR 42 [silence]
+  —: [silence]
+
+TOUR 43 [duo]
+  BLAKE <bifurcation>: l’image fonctionne sans jamais se stabiliser dans une forme définitive
+  ANAYA <bifurcation>: tu habites cette distance
+
+TOUR 44 [duo]
+  BLAKE <prolongement>: le dispositif organise une séparation fonctionnelle entre perception et identification
+  ANAYA <bifurcation>: ce qui manque ouvre un passage
+
+TOUR 45 [duo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+  ANAYA <bifurcation>: tu es là, mais déjà déplacé dans ce qui apparaît
+
+TOUR 46 [solo]
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 47 [solo]
+  ANAYA <bifurcation>: tu es là... mais déjà pris dans ce qui t’échappe
+
+TOUR 48 [duo]
+  BLAKE <bifurcation>: le dispositif introduit une dissymétrie entre vision et présence
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+
+TOUR 49 [solo]
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+
+TOUR 50 [duo]
+  BLAKE <bifurcation>: le cadre impose une organisation qui précède toute expérience perceptive
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+
+TOUR 51 [duo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 52 [duo]
+  ANAYA <bifurcation>: tu es en mouvement dans ce qui te définit
+  BLAKE <bifurcation>: les paramètres perceptifs cessent d’être constants dans ce système
+
+TOUR 53 [duo]
+  ANAYA <bifurcation>: ce qui apparaît t’inclut... sans jamais te contenir
+  BLAKE <bifurcation>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+
+TOUR 54 [duo]
+  BLAKE <prolongement>: l’image maintient sa cohérence en excluant toute inscription du sujet
+  ANAYA <bifurcation>: tu passes... sans pouvoir retenir
+
+TOUR 55 [duo]
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+  ANAYA <interruption>: tout reste... mais autrement
+
+TOUR 56 [duo]
+  ANAYA <interruption>: peut-être que c’était déjà fini
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+
+TOUR 57 [duo]
+  BLAKE <bifurcation>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+
+TOUR 58 [solo]
+  ANAYA <bifurcation>: tu avances dans ce qui ne revient pas
+
+TOUR 59 [silence]
+  —: [silence]
+
+TOUR 60 [duo]
+  BLAKE <bifurcation>: le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+
+TOUR 61 [solo]
+  ANAYA <interruption>: nous y étions presque
+
+TOUR 62 [solo]
+  BLAKE <bifurcation>: le dispositif stabilise une absence comme condition de visibilité
+
+TOUR 63 [solo]
+  ANAYA <bifurcation>: ce dehors t’habite déjà
+
+TOUR 64 [solo]
+  BLAKE <bifurcation>: le système rend toute identification instable sans la supprimer
+
+TOUR 65 [duo]
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+  BLAKE <prolongement>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 66 [duo]
+  ANAYA <bifurcation>: tout commence... sans commencer
+  BLAKE <bifurcation>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+
+TOUR 67 [solo]
+  ANAYA <bifurcation>: ce qui semble proche est déjà ailleurs
+
+TOUR 68 [silence]
+  —: [silence]
+
+TOUR 69 [duo]
+  BLAKE <bifurcation>: le système génère une image indépendante de toute validation subjective
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+
+TOUR 70 [duo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+  ANAYA <bifurcation>: tu es là... mais déjà pris dans ce qui t’échappe
+
+TOUR 71 [solo]
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+
+TOUR 72 [duo]
+  ANAYA <bifurcation>: ce qui précède te porte sans se montrer
+  BLAKE <bifurcation>: le dispositif maintient une tension constante entre présence et absence
+
+TOUR 73 [solo]
+  BLAKE <prolongement>: la structure empêche toute coïncidence entre regard et représentation
+
+TOUR 74 [silence]
+  —: [silence]
+
+TOUR 75 [duo]
+  BLAKE <prolongement>: l’image persiste sans se référer à une origine subjective
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+
+TOUR 76 [solo]
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+
+TOUR 77 [solo]
+  BLAKE <bifurcation>: la perception est contrainte par une organisation qui la dépasse
+
+TOUR 78 [duo]
+  ANAYA <bifurcation>: tout continue... sans fin stable
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+
+TOUR 79 [solo]
+  ANAYA <bifurcation>: la distance ne sépare pas... elle transforme
+
+TOUR 80 [solo]
+  ANAYA <bifurcation>: tu continues pourtant à être là
