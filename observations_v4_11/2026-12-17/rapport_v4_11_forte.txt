@@ -1,0 +1,610 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20261217000
+Voix présentes : LEI, SOREL, ANAYA
+Voix silencieuses pour toute la séquence : BLAKE
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 10
+  duo: 36
+  trio: 26
+  quatre_voix: 0
+
+Positions des silences : [4, 9, 21, 30, 43, 59, 64, 71]
+Prises de parole actives : 160
+Répétitions exactes dans les 24 dernières phrases actives : 0
+Apparitions par voix : {'SOREL': 53, 'LEI': 53, 'ANAYA': 54}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 116, 'interruption': 18, 'contrepoint': 19, 'prolongement': 3, 'déplacement': 2, 'contestation': 1}
+Collisions locales détectées : 85
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 01 — SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+                 → LEI : ce n’est pas toi qui manques... c’est la place que tu crois occuper
+    recouvrement=0.0 ; registres=philosophique / affectif, spatial
+  tour 01 — LEI : ce n’est pas toi qui manques... c’est la place que tu crois occuper
+                 → ANAYA : tout commence... sans commencer
+    recouvrement=0.0 ; registres=affectif, spatial / indéterminé
+  tour 02 — LEI : tu crois regarder quelque chose... mais ça continue ailleurs
+                 → SOREL : la transparence supposée est ici structurellement impossible
+    recouvrement=0.0 ; registres=perceptif, spatial / indéterminé
+  tour 03 — SOREL : la condition de vision implique une perte préalable de présence
+                 → ANAYA : nous y étions presque
+    recouvrement=0.0 ; registres=philosophique / affectif, rupture
+  tour 03 — ANAYA : nous y étions presque
+                 → LEI : le regard ne coïncide jamais avec ce qu’il voit
+    recouvrement=0.0 ; registres=affectif, rupture / perceptif
+  tour 05 — SOREL : le sujet n’est pas absent, il est rendu inopérant par le dispositif
+                 → ANAYA : tu fais déjà partie de ce qui te dépasse
+    recouvrement=0.0 ; registres=philosophique, technique / indéterminé
+  tour 05 — ANAYA : tu fais déjà partie de ce qui te dépasse
+                 → LEI : la netteté serait un contresens ici...
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 06 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → LEI : attends... non
+    recouvrement=0.0 ; registres=philosophique, technique / rupture
+  tour 08 — ANAYA : tu es là... mais déjà pris dans ce qui t’échappe
+                 → SOREL : le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+    recouvrement=0.0 ; registres=affectif / perceptif, philosophique
+  tour 10 — LEI : l’absence est déjà là... avant ton regard
+                 → ANAYA : la position devient un passage que tu ne peux pas fixer
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 10 — ANAYA : la position devient un passage que tu ne peux pas fixer
+                 → SOREL : la présence est produite au prix de son propre effacement
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 11 — LEI : le cadre agit... avant que tu n’y entres
+                 → ANAYA : ce qui apparaît t’inclut... sans jamais te contenir
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 12 — LEI : le retour a lieu... mais pas dans ta direction
+                 → ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+    recouvrement=0.0 ; registres=indéterminé / affectif
+  tour 13 — LEI : tu regardes depuis un point déjà déplacé
+                 → SOREL : l’expérience dépend d’une extériorité irréductible
+    recouvrement=0.0 ; registres=perceptif, spatial / philosophique
+  tour 13 — SOREL : l’expérience dépend d’une extériorité irréductible
+                 → ANAYA : tu participes à ce qui te traverse
+    recouvrement=0.0 ; registres=philosophique / affectif
+  tour 14 — SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+                 → LEI : tu es pris dans ce qui ne te renvoie rien
+    recouvrement=0.0 ; registres=perceptif, philosophique / indéterminé
+  tour 15 — ANAYA : peut-être que c’était déjà fini
+                 → LEI : tu ne peux pas t’installer dans ce que tu vois
+    recouvrement=0.0 ; registres=affectif, rupture / perceptif
+  tour 17 — SOREL : l’origine est neutralisée par la logique du dispositif
+                 → ANAYA : ce qui manque ouvre un passage
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 17 — ANAYA : ce qui manque ouvre un passage
+                 → LEI : le retour existe... mais ne revient pas
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 18 — ANAYA : tout continue... sans fin stable
+                 → LEI : tu restes dehors... même en regardant
+    recouvrement=0.0 ; registres=indéterminé / perceptif, spatial
+  tour 19 — SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+                 → LEI : tu ne peux pas revenir sur ce qui est déjà là
+    recouvrement=0.0 ; registres=spatial, technique / indéterminé
+  tour 19 — LEI : tu ne peux pas revenir sur ce qui est déjà là
+                 → ANAYA : tu touches à ce qui t’échappe sans pouvoir le retenir
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 20 — LEI : tu arrives après que quelque chose a déjà commencé à se décider
+                 → ANAYA : la surface relie sans jamais fixer
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 22 — SOREL : la coïncidence est annulée par le fonctionnement du dispositif
+                 → LEI : le point existe... mais il ne t’est jamais donné
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 22 — LEI : le point existe... mais il ne t’est jamais donné
+                 → ANAYA : tu es présent... autrement que visible
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 23 — SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+                 → ANAYA : tu avances dans ce qui ne revient pas
+    recouvrement=0.0 ; registres=rupture, technique / indéterminé
+  tour 23 — ANAYA : tu avances dans ce qui ne revient pas
+                 → LEI : tu vois... mais depuis un décalage irréductible
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 24 — ANAYA : les deux coexistent sans se résoudre
+                 → LEI : ce n’est pas toi qui manques... c’est la place que tu crois occuper
+    recouvrement=0.0 ; registres=indéterminé / affectif, spatial
+  tour 26 — LEI : la distance est déjà en place... avant ton geste
+                 → SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 26 — SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+                 → ANAYA : tu es séparé... sans être isolé
+    recouvrement=0.0 ; registres=perceptif, philosophique / indéterminé
+  tour 27 — ANAYA : tu habites cette distance
+                 → LEI : le système te précède désormais
+    recouvrement=0.0 ; registres=spatial / technique
+  tour 28 — SOREL : la proximité perceptive est une illusion produite
+                 → LEI : le cadre a changé... sans que tu le voies
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 28 — LEI : le cadre a changé... sans que tu le voies
+                 → ANAYA : ce qui t’accueille ne demande pas que tu sois visible
+    recouvrement=0.0 ; registres=spatial / affectif, perceptif
+  tour 29 — ANAYA : ce qui précède te porte sans se montrer
+                 → SOREL : le dispositif interdit le retour exact vers la position qui l’a produit
+    recouvrement=0.0 ; registres=indéterminé / spatial, technique
+  tour 33 — ANAYA : tu arrives dans quelque chose qui était déjà en train de devenir
+                 → SOREL : la résolution est empêchée par la condition même du dispositif
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 33 — SOREL : la résolution est empêchée par la condition même du dispositif
+                 → LEI : tu arrives... quand la position n’est déjà plus disponible
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 34 — ANAYA : ce que tu perds te relie autrement
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=affectif / philosophique
+  tour 35 — ANAYA : ce qui semble proche est déjà ailleurs
+                 → LEI : la séparation reste... même quand tu t’en approches
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 36 — SOREL : la représentation suppose ici l’effacement de celui qui regarde
+                 → LEI : aucun point de départ ne t’est accessible
+    recouvrement=0.0 ; registres=perceptif / spatial
+  tour 37 — ANAYA : tu es là... mais déjà pris dans ce qui t’échappe
+                 → LEI : ce qui te dépasse agit déjà en toi...
+    recouvrement=0.0 ; registres=affectif / indéterminé
+  tour 37 — LEI : ce qui te dépasse agit déjà en toi...
+                 → SOREL : la circularité du regard est ici rendue structurellement impossible
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 38 — ANAYA : la distance ne sépare pas... elle transforme
+                 → SOREL : la tension n’est pas un effet mais une condition
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 38 — SOREL : la tension n’est pas un effet mais une condition
+                 → LEI : tu ne peux pas confirmer ce que tu vois
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 40 — ANAYA : tu es là, mais déjà déplacé dans ce qui apparaît
+                 → SOREL : l’origine est neutralisée par la logique du dispositif
+    recouvrement=0.0 ; registres=affectif / philosophique, technique
+  tour 41 — SOREL : nous avons perdu le fil, semble-t-il
+                 → LEI : tu ne peux pas revenir sur ce qui est déjà là
+    recouvrement=0.0 ; registres=rupture / indéterminé
+  tour 41 — LEI : tu ne peux pas revenir sur ce qui est déjà là
+                 → ANAYA : tu touches à ce qui t’échappe sans pouvoir le retenir
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 44 — ANAYA : le cercle existe... mais il ne se referme pas sur toi
+                 → SOREL : l’appropriation est neutralisée par la structure du dispositif
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 46 — LEI : ce que tu perçois se forme... ailleurs que là où tu te tiens
+                 → SOREL : la stabilité apparente masque une transformation des conditions
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 47 — ANAYA : ce dehors t’habite déjà
+                 → LEI : le retour a lieu... mais pas dans ta direction
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 48 — SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+                 → LEI : tu peux te reconnaître... sans jamais t’y fixer
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+  tour 48 — LEI : tu peux te reconnaître... sans jamais t’y fixer
+                 → ANAYA : tu passes... sans pouvoir retenir
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 49 — LEI : tu es là... et déjà ailleurs
+                 → SOREL : la proximité perceptive est une illusion produite
+    recouvrement=0.0 ; registres=affectif, spatial / indéterminé
+  tour 50 — ANAYA : tu es en mouvement dans ce qui te définit
+                 → LEI : tu ne peux pas t’installer dans ce que tu vois
+    recouvrement=0.0 ; registres=affectif / perceptif
+  tour 51 — SOREL : toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+                 → LEI : la netteté serait un contresens ici...
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 51 — LEI : la netteté serait un contresens ici...
+                 → ANAYA : nous y étions presque
+    recouvrement=0.0 ; registres=perceptif / affectif, rupture
+  tour 52 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → ANAYA : tu continues pourtant à être là
+    recouvrement=0.0 ; registres=philosophique, technique / indéterminé
+  tour 53 — SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+                 → ANAYA : la surface ne fixe rien... elle laisse passer
+    recouvrement=0.0 ; registres=rupture, technique / spatial
+  tour 53 — ANAYA : la surface ne fixe rien... elle laisse passer
+                 → LEI : ce que tu vois se décide... avant ton regard
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 54 — SOREL : la critique ne trouve plus de point d’appui
+                 → ANAYA : tu avances dans ce qui ne revient pas
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 55 — SOREL : la résolution est empêchée par la condition même du dispositif
+                 → ANAYA : ce que tu perds te relie autrement
+    recouvrement=0.0 ; registres=philosophique, technique / affectif
+  tour 56 — ANAYA : tout reste... mais autrement
+                 → SOREL : l’identification fonctionne comme une opération toujours incomplète
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 57 — SOREL : nous avons perdu le fil, semble-t-il
+                 → LEI : tu es déjà engagé... avant même de regarder
+    recouvrement=0.0 ; registres=rupture / perceptif
+  tour 58 — ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+                 → SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+    recouvrement=0.0 ; registres=affectif / perceptif, philosophique
+  tour 58 — SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+                 → LEI : aucun point de départ ne t’est accessible
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 60 — ANAYA : la surface relie sans jamais fixer
+                 → SOREL : le sujet n’est pas absent, il est rendu inopérant par le dispositif
+    recouvrement=0.0 ; registres=spatial / philosophique, technique
+  tour 61 — ANAYA : tu es présent... autrement que visible
+                 → LEI : la séparation reste... même quand tu t’en approches
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 61 — LEI : la séparation reste... même quand tu t’en approches
+                 → SOREL : l’origine est neutralisée par la logique du dispositif
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 62 — LEI : tu ne peux pas confirmer ce que tu vois
+                 → ANAYA : le cercle existe... mais il ne se referme pas sur toi
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 63 — SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+                 → ANAYA : tu participes à ce qui te traverse
+    recouvrement=0.0 ; registres=philosophique / affectif
+  tour 63 — ANAYA : tu participes à ce qui te traverse
+                 → LEI : le cadre a changé... sans que tu le voies
+    recouvrement=0.0 ; registres=affectif / spatial
+  tour 68 — LEI : tu peux te reconnaître... sans jamais t’y fixer
+                 → SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+    recouvrement=0.0 ; registres=indéterminé / spatial, technique
+  tour 69 — LEI : le regard ne coïncide jamais avec ce qu’il voit
+                 → ANAYA : ce qui précède te porte sans se montrer
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 70 — SOREL : l’appropriation est neutralisée par la structure du dispositif
+                 → LEI : tu es pris dans ce qui ne te renvoie rien
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 72 — ANAYA : la position devient un passage que tu ne peux pas fixer
+                 → SOREL : la proximité perceptive est une illusion produite
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 73 — LEI : la distance est déjà en place... avant ton geste
+                 → SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 73 — SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+                 → ANAYA : ce qui semble proche est déjà ailleurs
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 74 — SOREL : la critique ne trouve plus de point d’appui
+                 → ANAYA : ce qui t’accueille ne demande pas que tu sois visible
+    recouvrement=0.0 ; registres=spatial / affectif, perceptif
+  tour 75 — LEI : le système te précède désormais
+                 → ANAYA : la distance ne sépare pas... elle transforme
+    recouvrement=0.0 ; registres=technique / spatial
+  tour 76 — SOREL : ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+                 → LEI : l’absence est déjà là... avant ton regard
+    recouvrement=0.0 ; registres=indéterminé / perceptif, philosophique
+  tour 76 — LEI : l’absence est déjà là... avant ton regard
+                 → ANAYA : tu arrives dans quelque chose qui était déjà en train de devenir
+    recouvrement=0.0 ; registres=perceptif, philosophique / indéterminé
+  tour 78 — ANAYA : tu touches à ce qui t’échappe sans pouvoir le retenir
+                 → LEI : ce que tu cherches ici a peut-être déjà changé de place
+    recouvrement=0.0 ; registres=perceptif / spatial
+  tour 79 — LEI : ce que tu perçois se forme... ailleurs que là où tu te tiens
+                 → SOREL : la présence est produite au prix de son propre effacement
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 79 — SOREL : la présence est produite au prix de son propre effacement
+                 → ANAYA : les deux coexistent sans se résoudre
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+  tour 80 — LEI : le retour a lieu... mais pas dans ta direction
+                 → SOREL : la condition de vision implique une perte préalable de présence
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 80 — SOREL : la condition de vision implique une perte préalable de présence
+                 → ANAYA : tout reste... mais autrement
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+
+SÉQUENCE
+
+TOUR 01 [trio]
+  SOREL <ouverture>: la visibilité repose ici sur une exclusion constitutive du sujet
+  LEI <bifurcation>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+  ANAYA <bifurcation>: tout commence... sans commencer
+
+TOUR 02 [duo]
+  LEI <bifurcation>: tu crois regarder quelque chose... mais ça continue ailleurs
+  SOREL <bifurcation>: la transparence supposée est ici structurellement impossible
+
+TOUR 03 [trio]
+  SOREL <bifurcation>: la condition de vision implique une perte préalable de présence
+  ANAYA <interruption>: nous y étions presque
+  LEI <bifurcation>: le regard ne coïncide jamais avec ce qu’il voit
+
+TOUR 04 [silence]
+  —: [silence]
+
+TOUR 05 [trio]
+  SOREL <bifurcation>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+  ANAYA <bifurcation>: tu fais déjà partie de ce qui te dépasse
+  LEI <contrepoint>: la netteté serait un contresens ici...
+
+TOUR 06 [duo]
+  SOREL <bifurcation>: le dispositif annule les distinctions qu’il semblait produire
+  LEI <interruption>: attends... non
+
+TOUR 07 [solo]
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 08 [duo]
+  ANAYA <bifurcation>: tu es là... mais déjà pris dans ce qui t’échappe
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 09 [silence]
+  —: [silence]
+
+TOUR 10 [trio]
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+  SOREL <contrepoint>: la présence est produite au prix de son propre effacement
+
+TOUR 11 [duo]
+  LEI <bifurcation>: le cadre agit... avant que tu n’y entres
+  ANAYA <bifurcation>: ce qui apparaît t’inclut... sans jamais te contenir
+
+TOUR 12 [duo]
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+
+TOUR 13 [trio]
+  LEI <prolongement>: tu regardes depuis un point déjà déplacé
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+
+TOUR 14 [duo]
+  SOREL <contrepoint>: la présence visible suppose la suppression de ce qui devrait la garantir
+  LEI <bifurcation>: tu es pris dans ce qui ne te renvoie rien
+
+TOUR 15 [duo]
+  ANAYA <interruption>: peut-être que c’était déjà fini
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+
+TOUR 16 [duo]
+  SOREL <bifurcation>: la structure précède ce que tu crois vivre immédiatement
+  LEI <interruption>: tu étais là il y a une seconde...
+
+TOUR 17 [trio]
+  SOREL <bifurcation>: l’origine est neutralisée par la logique du dispositif
+  ANAYA <bifurcation>: ce qui manque ouvre un passage
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+
+TOUR 18 [duo]
+  ANAYA <bifurcation>: tout continue... sans fin stable
+  LEI <bifurcation>: tu restes dehors... même en regardant
+
+TOUR 19 [trio]
+  SOREL <prolongement>: il n’y a jamais eu de point extérieur à ce dispositif
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+
+TOUR 20 [duo]
+  LEI <bifurcation>: tu arrives après que quelque chose a déjà commencé à se décider
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+
+TOUR 21 [silence]
+  —: [silence]
+
+TOUR 22 [trio]
+  SOREL <contrepoint>: la coïncidence est annulée par le fonctionnement du dispositif
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+  ANAYA <bifurcation>: tu es présent... autrement que visible
+
+TOUR 23 [trio]
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+  ANAYA <bifurcation>: tu avances dans ce qui ne revient pas
+  LEI <bifurcation>: tu vois... mais depuis un décalage irréductible
+
+TOUR 24 [duo]
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+  LEI <bifurcation>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+
+TOUR 25 [solo]
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+
+TOUR 26 [trio]
+  LEI <bifurcation>: la distance est déjà en place... avant ton geste
+  SOREL <bifurcation>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  ANAYA <bifurcation>: tu es séparé... sans être isolé
+
+TOUR 27 [duo]
+  ANAYA <bifurcation>: tu habites cette distance
+  LEI <bifurcation>: le système te précède désormais
+
+TOUR 28 [trio]
+  SOREL <bifurcation>: la proximité perceptive est une illusion produite
+  LEI <bifurcation>: le cadre a changé... sans que tu le voies
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 29 [duo]
+  ANAYA <bifurcation>: ce qui précède te porte sans se montrer
+  SOREL <contrepoint>: le dispositif interdit le retour exact vers la position qui l’a produit
+
+TOUR 30 [silence]
+  —: [silence]
+
+TOUR 31 [solo]
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+
+TOUR 32 [solo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+
+TOUR 33 [trio]
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+  SOREL <contrepoint>: la résolution est empêchée par la condition même du dispositif
+  LEI <bifurcation>: tu arrives... quand la position n’est déjà plus disponible
+
+TOUR 34 [duo]
+  ANAYA <bifurcation>: ce que tu perds te relie autrement
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 35 [duo]
+  ANAYA <déplacement>: ce qui semble proche est déjà ailleurs
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+
+TOUR 36 [duo]
+  SOREL <bifurcation>: la représentation suppose ici l’effacement de celui qui regarde
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+
+TOUR 37 [trio]
+  ANAYA <bifurcation>: tu es là... mais déjà pris dans ce qui t’échappe
+  LEI <bifurcation>: ce qui te dépasse agit déjà en toi...
+  SOREL <bifurcation>: la circularité du regard est ici rendue structurellement impossible
+
+TOUR 38 [trio]
+  ANAYA <bifurcation>: la distance ne sépare pas... elle transforme
+  SOREL <contrepoint>: la tension n’est pas un effet mais une condition
+  LEI <bifurcation>: tu ne peux pas confirmer ce que tu vois
+
+TOUR 39 [duo]
+  ANAYA <bifurcation>: tu fais déjà partie de ce qui te dépasse
+  SOREL <bifurcation>: la structure précède ce que tu crois vivre immédiatement
+
+TOUR 40 [duo]
+  ANAYA <bifurcation>: tu es là, mais déjà déplacé dans ce qui apparaît
+  SOREL <contrepoint>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 41 [trio]
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+
+TOUR 42 [solo]
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 43 [silence]
+  —: [silence]
+
+TOUR 44 [duo]
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+  SOREL <contrepoint>: l’appropriation est neutralisée par la structure du dispositif
+
+TOUR 45 [solo]
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+
+TOUR 46 [duo]
+  LEI <bifurcation>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+
+TOUR 47 [duo]
+  ANAYA <bifurcation>: ce dehors t’habite déjà
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+
+TOUR 48 [trio]
+  SOREL <bifurcation>: la visibilité repose ici sur une exclusion constitutive du sujet
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+  ANAYA <bifurcation>: tu passes... sans pouvoir retenir
+
+TOUR 49 [duo]
+  LEI <bifurcation>: tu es là... et déjà ailleurs
+  SOREL <bifurcation>: la proximité perceptive est une illusion produite
+
+TOUR 50 [duo]
+  ANAYA <bifurcation>: tu es en mouvement dans ce qui te définit
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+
+TOUR 51 [trio]
+  SOREL <bifurcation>: toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+  LEI <contrepoint>: la netteté serait un contresens ici...
+  ANAYA <interruption>: nous y étions presque
+
+TOUR 52 [duo]
+  SOREL <bifurcation>: le dispositif annule les distinctions qu’il semblait produire
+  ANAYA <bifurcation>: tu continues pourtant à être là
+
+TOUR 53 [trio]
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+  LEI <bifurcation>: ce que tu vois se décide... avant ton regard
+
+TOUR 54 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  ANAYA <bifurcation>: tu avances dans ce qui ne revient pas
+
+TOUR 55 [duo]
+  SOREL <contrepoint>: la résolution est empêchée par la condition même du dispositif
+  ANAYA <bifurcation>: ce que tu perds te relie autrement
+
+TOUR 56 [trio]
+  LEI <bifurcation>: tu arrives après que quelque chose a déjà commencé à se décider
+  ANAYA <interruption>: tout reste... mais autrement
+  SOREL <contrepoint>: l’identification fonctionne comme une opération toujours incomplète
+
+TOUR 57 [duo]
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+  LEI <bifurcation>: tu es déjà engagé... avant même de regarder
+
+TOUR 58 [trio]
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+  SOREL <contrepoint>: la présence visible suppose la suppression de ce qui devrait la garantir
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+
+TOUR 59 [silence]
+  —: [silence]
+
+TOUR 60 [duo]
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+  SOREL <contrepoint>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+
+TOUR 61 [trio]
+  ANAYA <prolongement>: tu es présent... autrement que visible
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+  SOREL <bifurcation>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 62 [duo]
+  LEI <bifurcation>: tu ne peux pas confirmer ce que tu vois
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+
+TOUR 63 [trio]
+  SOREL <contestation>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+  LEI <bifurcation>: le cadre a changé... sans que tu le voies
+
+TOUR 64 [silence]
+  —: [silence]
+
+TOUR 65 [solo]
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+
+TOUR 66 [solo]
+  SOREL <bifurcation>: la transparence supposée est ici structurellement impossible
+
+TOUR 67 [solo]
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 68 [duo]
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+  SOREL <bifurcation>: il n’y a jamais eu de point extérieur à ce dispositif
+
+TOUR 69 [duo]
+  LEI <bifurcation>: le regard ne coïncide jamais avec ce qu’il voit
+  ANAYA <bifurcation>: ce qui précède te porte sans se montrer
+
+TOUR 70 [duo]
+  SOREL <contrepoint>: l’appropriation est neutralisée par la structure du dispositif
+  LEI <bifurcation>: tu es pris dans ce qui ne te renvoie rien
+
+TOUR 71 [silence]
+  —: [silence]
+
+TOUR 72 [duo]
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+  SOREL <contrepoint>: la proximité perceptive est une illusion produite
+
+TOUR 73 [trio]
+  LEI <déplacement>: la distance est déjà en place... avant ton geste
+  SOREL <bifurcation>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  ANAYA <bifurcation>: ce qui semble proche est déjà ailleurs
+
+TOUR 74 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 75 [duo]
+  LEI <bifurcation>: le système te précède désormais
+  ANAYA <bifurcation>: la distance ne sépare pas... elle transforme
+
+TOUR 76 [trio]
+  SOREL <bifurcation>: ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+
+TOUR 77 [solo]
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+
+TOUR 78 [duo]
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+
+TOUR 79 [trio]
+  LEI <bifurcation>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+  SOREL <bifurcation>: la présence est produite au prix de son propre effacement
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+
+TOUR 80 [trio]
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+  SOREL <bifurcation>: la condition de vision implique une perte préalable de présence
+  ANAYA <interruption>: tout reste... mais autrement
