@@ -1,0 +1,453 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20261218000
+Voix présentes : LEI, SOREL
+Voix silencieuses pour toute la séquence : ANAYA, BLAKE
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 24
+  duo: 48
+  trio: 0
+  quatre_voix: 0
+
+Positions des silences : [5, 12, 18, 39, 45, 61, 69, 80]
+Prises de parole actives : 120
+Répétitions exactes dans les 24 dernières phrases actives : 0
+Apparitions par voix : {'LEI': 60, 'SOREL': 60}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 91, 'contrepoint': 4, 'interruption': 13, 'contestation': 4, 'prolongement': 7}
+Collisions locales détectées : 46
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 01 — LEI : tu es déjà engagé... avant même de regarder
+                 → SOREL : la résolution est empêchée par la condition même du dispositif
+    recouvrement=0.0 ; registres=perceptif / philosophique, technique
+  tour 02 — SOREL : toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+                 → LEI : le regard ne coïncide jamais avec ce qu’il voit
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 07 — SOREL : nous avons perdu le fil, semble-t-il
+                 → LEI : le cadre agit... avant que tu n’y entres
+    recouvrement=0.0 ; registres=rupture / spatial
+  tour 08 — SOREL : la proximité perceptive est une illusion produite
+                 → LEI : aucun point de départ ne t’est accessible
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 09 — SOREL : le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+                 → LEI : le point existe... mais il ne t’est jamais donné
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 10 — SOREL : la tension n’est pas un effet mais une condition
+                 → LEI : le cadre a changé... sans que tu le voies
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 13 — LEI : ce que tu perçois se forme... ailleurs que là où tu te tiens
+                 → SOREL : l’identification fonctionne comme une opération toujours incomplète
+    recouvrement=0.0 ; registres=spatial / technique
+  tour 15 — SOREL : la présence est produite au prix de son propre effacement
+                 → LEI : le retour existe... mais ne revient pas
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+  tour 16 — SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+                 → LEI : tu arrives... quand la position n’est déjà plus disponible
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 17 — SOREL : la condition de vision implique une perte préalable de présence
+                 → LEI : le système te précède désormais
+    recouvrement=0.0 ; registres=philosophique / technique
+  tour 19 — SOREL : l’expérience dépend d’une extériorité irréductible
+                 → LEI : tu ne peux pas t’installer dans ce que tu vois
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 22 — SOREL : la stabilité apparente masque une transformation des conditions
+                 → LEI : tu crois regarder quelque chose... mais ça continue ailleurs
+    recouvrement=0.0 ; registres=philosophique / perceptif, spatial
+  tour 23 — SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+                 → LEI : l’absence est déjà là... avant ton regard
+    recouvrement=0.0 ; registres=spatial, technique / perceptif, philosophique
+  tour 25 — LEI : tu restes dehors... même en regardant
+                 → SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+    recouvrement=0.0 ; registres=perceptif, spatial / rupture, technique
+  tour 26 — LEI : ce qui te dépasse agit déjà en toi...
+                 → SOREL : il n'y a pas de monde comme totalité
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 27 — LEI : tu étais là il y a une seconde...
+                 → SOREL : l’appropriation est neutralisée par la structure du dispositif
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 28 — SOREL : la circularité du regard est ici rendue structurellement impossible
+                 → LEI : attends... non
+    recouvrement=0.0 ; registres=perceptif / rupture
+  tour 29 — LEI : tu arrives après que quelque chose a déjà commencé à se décider
+                 → SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+    recouvrement=0.0 ; registres=indéterminé / perceptif, philosophique
+  tour 30 — LEI : la distance est déjà en place... avant ton geste
+                 → SOREL : le dispositif annule les distinctions qu’il semblait produire
+    recouvrement=0.0 ; registres=spatial / philosophique, technique
+  tour 31 — SOREL : le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+                 → LEI : le cadre agit... avant que tu n’y entres
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 32 — LEI : tu ne peux pas confirmer ce que tu vois
+                 → SOREL : la tension n’est pas un effet mais une condition
+    recouvrement=0.0 ; registres=perceptif / philosophique
+  tour 33 — LEI : tu vois... mais depuis un décalage irréductible
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=perceptif / rupture
+  tour 36 — LEI : tu es là... et déjà ailleurs
+                 → SOREL : toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+    recouvrement=0.0 ; registres=affectif, spatial / philosophique
+  tour 37 — LEI : ce que tu vois se décide... avant ton regard
+                 → SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+    recouvrement=0.0 ; registres=perceptif / philosophique
+  tour 38 — LEI : ce n’est pas toi qui manques... c’est la place que tu crois occuper
+                 → SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+    recouvrement=0.0 ; registres=affectif, spatial / perceptif, philosophique
+  tour 40 — LEI : tu regardes depuis un point déjà déplacé
+                 → SOREL : la proximité perceptive est une illusion produite
+    recouvrement=0.0 ; registres=perceptif, spatial / indéterminé
+  tour 41 — LEI : tu peux te reconnaître... sans jamais t’y fixer
+                 → SOREL : le dispositif interdit le retour exact vers la position qui l’a produit
+    recouvrement=0.0 ; registres=indéterminé / spatial, technique
+  tour 42 — SOREL : la structure précède ce que tu crois vivre immédiatement
+                 → LEI : la netteté serait un contresens ici...
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 43 — LEI : tu ne peux pas t’installer dans ce que tu vois
+                 → SOREL : l’expérience dépend d’une extériorité irréductible
+    recouvrement=0.0 ; registres=perceptif / philosophique
+  tour 46 — LEI : tu ne peux pas revenir sur ce qui est déjà là
+                 → SOREL : la présence est produite au prix de son propre effacement
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 47 — SOREL : la critique ne trouve plus de point d’appui
+                 → LEI : le retour existe... mais ne revient pas
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 48 — SOREL : la stabilité apparente masque une transformation des conditions
+                 → LEI : ce que tu perçois se forme... ailleurs que là où tu te tiens
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 50 — LEI : la séparation reste... même quand tu t’en approches
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 52 — LEI : tu crois regarder quelque chose... mais ça continue ailleurs
+                 → SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+    recouvrement=0.0 ; registres=perceptif, spatial / rupture, technique
+  tour 54 — SOREL : l’origine est neutralisée par la logique du dispositif
+                 → LEI : attends... non
+    recouvrement=0.0 ; registres=philosophique, technique / rupture
+  tour 56 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → LEI : la distance est déjà en place... avant ton geste
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 63 — SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+                 → LEI : ce qui te dépasse agit déjà en toi...
+    recouvrement=0.0 ; registres=spatial, technique / indéterminé
+  tour 64 — LEI : tu regardes depuis un point déjà déplacé
+                 → SOREL : l’appropriation est neutralisée par la structure du dispositif
+    recouvrement=0.0 ; registres=perceptif, spatial / technique
+  tour 65 — SOREL : la coïncidence est annulée par le fonctionnement du dispositif
+                 → LEI : tu es là... et déjà ailleurs
+    recouvrement=0.0 ; registres=philosophique, technique / affectif, spatial
+  tour 67 — LEI : aucun point de départ ne t’est accessible
+                 → SOREL : la transparence supposée est ici structurellement impossible
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 70 — LEI : le point existe... mais il ne t’est jamais donné
+                 → SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 71 — LEI : tu es déjà engagé... avant même de regarder
+                 → SOREL : la structure précède ce que tu crois vivre immédiatement
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 73 — LEI : ce que tu cherches ici a peut-être déjà changé de place
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=spatial / rupture
+  tour 74 — SOREL : la circularité du regard est ici rendue structurellement impossible
+                 → LEI : tu arrives... quand la position n’est déjà plus disponible
+    recouvrement=0.0 ; registres=perceptif / spatial
+  tour 76 — SOREL : la stabilité apparente masque une transformation des conditions
+                 → LEI : la netteté serait un contresens ici...
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 77 — SOREL : la critique ne trouve plus de point d’appui
+                 → LEI : le système te précède désormais
+    recouvrement=0.0 ; registres=spatial / technique
+
+SÉQUENCE
+
+TOUR 01 [duo]
+  LEI <ouverture>: tu es déjà engagé... avant même de regarder
+  SOREL <bifurcation>: la résolution est empêchée par la condition même du dispositif
+
+TOUR 02 [duo]
+  SOREL <bifurcation>: toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+  LEI <contrepoint>: le regard ne coïncide jamais avec ce qu’il voit
+
+TOUR 03 [solo]
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+
+TOUR 04 [solo]
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+
+TOUR 05 [silence]
+  —: [silence]
+
+TOUR 06 [solo]
+  SOREL <bifurcation>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+
+TOUR 07 [duo]
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+  LEI <bifurcation>: le cadre agit... avant que tu n’y entres
+
+TOUR 08 [duo]
+  SOREL <bifurcation>: la proximité perceptive est une illusion produite
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+
+TOUR 09 [duo]
+  SOREL <bifurcation>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+
+TOUR 10 [duo]
+  SOREL <contestation>: la tension n’est pas un effet mais une condition
+  LEI <bifurcation>: le cadre a changé... sans que tu le voies
+
+TOUR 11 [solo]
+  SOREL <contestation>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 12 [silence]
+  —: [silence]
+
+TOUR 13 [duo]
+  LEI <bifurcation>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+  SOREL <bifurcation>: l’identification fonctionne comme une opération toujours incomplète
+
+TOUR 14 [duo]
+  SOREL <prolongement>: le dispositif interdit le retour exact vers la position qui l’a produit
+  LEI <prolongement>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+
+TOUR 15 [duo]
+  SOREL <bifurcation>: la présence est produite au prix de son propre effacement
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+
+TOUR 16 [duo]
+  SOREL <bifurcation>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+  LEI <bifurcation>: tu arrives... quand la position n’est déjà plus disponible
+
+TOUR 17 [duo]
+  SOREL <bifurcation>: la condition de vision implique une perte préalable de présence
+  LEI <bifurcation>: le système te précède désormais
+
+TOUR 18 [silence]
+  —: [silence]
+
+TOUR 19 [duo]
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+
+TOUR 20 [solo]
+  LEI <bifurcation>: la netteté serait un contresens ici...
+
+TOUR 21 [solo]
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+
+TOUR 22 [duo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+  LEI <bifurcation>: tu crois regarder quelque chose... mais ça continue ailleurs
+
+TOUR 23 [duo]
+  SOREL <bifurcation>: il n’y a jamais eu de point extérieur à ce dispositif
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+
+TOUR 24 [duo]
+  SOREL <bifurcation>: la forme excède toujours ce qu’elle prétend être
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+
+TOUR 25 [duo]
+  LEI <bifurcation>: tu restes dehors... même en regardant
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+
+TOUR 26 [duo]
+  LEI <bifurcation>: ce qui te dépasse agit déjà en toi...
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 27 [duo]
+  LEI <interruption>: tu étais là il y a une seconde...
+  SOREL <bifurcation>: l’appropriation est neutralisée par la structure du dispositif
+
+TOUR 28 [duo]
+  SOREL <prolongement>: la circularité du regard est ici rendue structurellement impossible
+  LEI <interruption>: attends... non
+
+TOUR 29 [duo]
+  LEI <bifurcation>: tu arrives après que quelque chose a déjà commencé à se décider
+  SOREL <bifurcation>: la présence visible suppose la suppression de ce qui devrait la garantir
+
+TOUR 30 [duo]
+  LEI <bifurcation>: la distance est déjà en place... avant ton geste
+  SOREL <bifurcation>: le dispositif annule les distinctions qu’il semblait produire
+
+TOUR 31 [duo]
+  SOREL <bifurcation>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+  LEI <bifurcation>: le cadre agit... avant que tu n’y entres
+
+TOUR 32 [duo]
+  LEI <bifurcation>: tu ne peux pas confirmer ce que tu vois
+  SOREL <bifurcation>: la tension n’est pas un effet mais une condition
+
+TOUR 33 [duo]
+  LEI <bifurcation>: tu vois... mais depuis un décalage irréductible
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 34 [solo]
+  SOREL <bifurcation>: la coïncidence est annulée par le fonctionnement du dispositif
+
+TOUR 35 [solo]
+  SOREL <prolongement>: la transparence supposée est ici structurellement impossible
+
+TOUR 36 [duo]
+  LEI <bifurcation>: tu es là... et déjà ailleurs
+  SOREL <bifurcation>: toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+
+TOUR 37 [duo]
+  LEI <bifurcation>: ce que tu vois se décide... avant ton regard
+  SOREL <bifurcation>: la visibilité repose ici sur une exclusion constitutive du sujet
+
+TOUR 38 [duo]
+  LEI <bifurcation>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+  SOREL <bifurcation>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+
+TOUR 39 [silence]
+  —: [silence]
+
+TOUR 40 [duo]
+  LEI <bifurcation>: tu regardes depuis un point déjà déplacé
+  SOREL <bifurcation>: la proximité perceptive est une illusion produite
+
+TOUR 41 [duo]
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+  SOREL <bifurcation>: le dispositif interdit le retour exact vers la position qui l’a produit
+
+TOUR 42 [duo]
+  SOREL <prolongement>: la structure précède ce que tu crois vivre immédiatement
+  LEI <contrepoint>: la netteté serait un contresens ici...
+
+TOUR 43 [duo]
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+
+TOUR 44 [solo]
+  LEI <bifurcation>: tu es pris dans ce qui ne te renvoie rien
+
+TOUR 45 [silence]
+  —: [silence]
+
+TOUR 46 [duo]
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+  SOREL <bifurcation>: la présence est produite au prix de son propre effacement
+
+TOUR 47 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+
+TOUR 48 [duo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+  LEI <bifurcation>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+
+TOUR 49 [solo]
+  LEI <interruption>: tu étais là il y a une seconde...
+
+TOUR 50 [duo]
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+  SOREL <bifurcation>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 51 [solo]
+  SOREL <bifurcation>: la représentation suppose ici l’effacement de celui qui regarde
+
+TOUR 52 [duo]
+  LEI <prolongement>: tu crois regarder quelque chose... mais ça continue ailleurs
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+
+TOUR 53 [solo]
+  SOREL <bifurcation>: la résolution est empêchée par la condition même du dispositif
+
+TOUR 54 [duo]
+  SOREL <contestation>: l’origine est neutralisée par la logique du dispositif
+  LEI <interruption>: attends... non
+
+TOUR 55 [solo]
+  SOREL <bifurcation>: ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+
+TOUR 56 [duo]
+  SOREL <contrepoint>: le dispositif annule les distinctions qu’il semblait produire
+  LEI <bifurcation>: la distance est déjà en place... avant ton geste
+
+TOUR 57 [solo]
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 58 [solo]
+  LEI <bifurcation>: tu vois... mais depuis un décalage irréductible
+
+TOUR 59 [solo]
+  SOREL <bifurcation>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 60 [solo]
+  LEI <bifurcation>: le regard ne coïncide jamais avec ce qu’il voit
+
+TOUR 61 [silence]
+  —: [silence]
+
+TOUR 62 [solo]
+  SOREL <bifurcation>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+
+TOUR 63 [duo]
+  SOREL <prolongement>: il n’y a jamais eu de point extérieur à ce dispositif
+  LEI <bifurcation>: ce qui te dépasse agit déjà en toi...
+
+TOUR 64 [duo]
+  LEI <bifurcation>: tu regardes depuis un point déjà déplacé
+  SOREL <bifurcation>: l’appropriation est neutralisée par la structure du dispositif
+
+TOUR 65 [duo]
+  SOREL <contestation>: la coïncidence est annulée par le fonctionnement du dispositif
+  LEI <bifurcation>: tu es là... et déjà ailleurs
+
+TOUR 66 [solo]
+  LEI <bifurcation>: tu restes dehors... même en regardant
+
+TOUR 67 [duo]
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+  SOREL <bifurcation>: la transparence supposée est ici structurellement impossible
+
+TOUR 68 [solo]
+  SOREL <bifurcation>: la présence visible suppose la suppression de ce qui devrait la garantir
+
+TOUR 69 [silence]
+  —: [silence]
+
+TOUR 70 [duo]
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+  SOREL <bifurcation>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+
+TOUR 71 [duo]
+  LEI <bifurcation>: tu es déjà engagé... avant même de regarder
+  SOREL <bifurcation>: la structure précède ce que tu crois vivre immédiatement
+
+TOUR 72 [solo]
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+
+TOUR 73 [duo]
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 74 [duo]
+  SOREL <bifurcation>: la circularité du regard est ici rendue structurellement impossible
+  LEI <bifurcation>: tu arrives... quand la position n’est déjà plus disponible
+
+TOUR 75 [solo]
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+
+TOUR 76 [duo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+  LEI <contrepoint>: la netteté serait un contresens ici...
+
+TOUR 77 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  LEI <bifurcation>: le système te précède désormais
+
+TOUR 78 [solo]
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+
+TOUR 79 [solo]
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+
+TOUR 80 [silence]
+  —: [silence]
