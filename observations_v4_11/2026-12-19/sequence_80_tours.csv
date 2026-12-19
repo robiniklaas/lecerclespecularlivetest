@@ -1,0 +1,129 @@
+﻿tour,type,voix,numero_phrase,operation,concepts,registres,perturbation,relation,phrase
+1,silence,,,silence,,,,silence,[silence]
+2,duo,LEI,32,rompre,rupture_totalite,rupture,,ouverture,attends... non
+2,duo,SOREL,20,contester,dispositif,technique; philosophique,,bifurcation,l’origine est neutralisée par la logique du dispositif
+3,duo,LEI,4,deplacer,retour_coincidence,indéterminé,,bifurcation,le retour a lieu... mais pas dans ta direction
+3,duo,SOREL,2,contester,absence_presence,philosophique; perceptif,,bifurcation,la présence visible suppose la suppression de ce qui devrait la garantir
+4,solo,SOREL,30,contester,dispositif,technique; philosophique,,bifurcation,le dispositif annule les distinctions qu’il semblait produire
+5,duo,SOREL,23,rompre,rupture_totalite,rupture,,interruption,"nous avons perdu le fil, semble-t-il"
+5,duo,LEI,19,deplacer,regard; sujet_observateur,perceptif,,bifurcation,tu es déjà engagé... avant même de regarder
+6,duo,LEI,11,deplacer,regard,perceptif,,déplacement,tu vois... mais depuis un décalage irréductible
+6,duo,SOREL,26,decrire,indetermine,indéterminé,,bifurcation,la forme excède toujours ce qu’elle prétend être
+7,duo,LEI,28,deplacer,regard,spatial; perceptif,,bifurcation,tu crois regarder quelque chose... mais ça continue ailleurs
+7,duo,SOREL,9,contester,absence_presence; sujet_observateur,philosophique,,bifurcation,la visibilité repose ici sur une exclusion constitutive du sujet
+8,duo,LEI,8,deplacer,dispositif,technique,,bifurcation,le système te précède désormais
+8,duo,SOREL,27,contester,regard; absence_presence,philosophique,,bifurcation,la condition de vision implique une perte préalable de présence
+9,solo,LEI,21,deplacer,retour_coincidence,indéterminé,,bifurcation,tu ne peux pas revenir sur ce qui est déjà là
+10,solo,SOREL,28,rompre,indetermine,spatial,,interruption,la critique ne trouve plus de point d’appui
+11,duo,LEI,25,deplacer,indetermine,indéterminé,,déplacement,tu peux te reconnaître... sans jamais t’y fixer
+11,duo,SOREL,15,decrire,distance,philosophique,,bifurcation,l’expérience dépend d’une extériorité irréductible
+12,duo,SOREL,6,contester,absence_presence,philosophique,,contrepoint,la présence est produite au prix de son propre effacement
+12,duo,LEI,20,deplacer,sujet_observateur,indéterminé,,bifurcation,tu arrives après que quelque chose a déjà commencé à se décider
+13,duo,SOREL,22,contester,dispositif; retour_coincidence,technique; philosophique,,bifurcation,la coïncidence est annulée par le fonctionnement du dispositif
+13,duo,LEI,23,deplacer,regard; distance,spatial; perceptif,,bifurcation,tu restes dehors... même en regardant
+14,duo,LEI,7,deplacer,dispositif,spatial,,bifurcation,le cadre a changé... sans que tu le voies
+14,duo,SOREL,14,rompre,rupture_totalite,technique; rupture,,interruption,il faudrait probablement recommencer... ou simplement recharger la page?
+15,duo,LEI,9,deplacer,regard,spatial,,bifurcation,ce que tu perçois se forme... ailleurs que là où tu te tiens
+15,duo,SOREL,1,contester,image_representation,philosophique; perceptif,,bifurcation,"tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
+16,duo,SOREL,21,decrire,indetermine,philosophique,,bifurcation,toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+16,duo,LEI,6,deplacer,regard; position; sujet_observateur; transformation,spatial; perceptif,,bifurcation,tu regardes depuis un point déjà déplacé
+17,silence,,,silence,,,,silence,[silence]
+18,duo,SOREL,7,decrire,transformation,philosophique,,prolongement,la stabilité apparente masque une transformation des conditions
+18,duo,LEI,22,deplacer+contester,regard,perceptif,,contrepoint,le regard ne coïncide jamais avec ce qu’il voit
+19,solo,LEI,24,deplacer,position,spatial,,bifurcation,aucun point de départ ne t’est accessible
+20,solo,LEI,3,contester,image_representation,perceptif,,bifurcation,la netteté serait un contresens ici...
+21,duo,LEI,17,deplacer,distance,spatial,,bifurcation,la distance est déjà en place... avant ton geste
+21,duo,SOREL,11,decrire,dispositif,indéterminé,,bifurcation,la structure précède ce que tu crois vivre immédiatement
+22,silence,,,silence,,,,silence,[silence]
+23,duo,SOREL,8,contester,dispositif; distance,technique; spatial,,contestation,il n’y a jamais eu de point extérieur à ce dispositif
+23,duo,LEI,13,deplacer,sujet_observateur,indéterminé,,bifurcation,tu es pris dans ce qui ne te renvoie rien
+24,solo,SOREL,24,contester,indetermine,philosophique,,bifurcation,la tension n’est pas un effet mais une condition
+25,solo,LEI,30,deplacer,retour_coincidence,indéterminé,,bifurcation,le retour existe... mais ne revient pas
+26,duo,SOREL,19,contester,dispositif; position; retour_coincidence,technique; spatial,,prolongement,le dispositif interdit le retour exact vers la position qui l’a produit
+26,duo,LEI,31,suspendre,indetermine,indéterminé,,interruption,tu étais là il y a une seconde...
+27,silence,,,silence,,,,silence,[silence]
+28,duo,SOREL,16,contester,distance,indéterminé,,bifurcation,la proximité perceptive est une illusion produite
+28,duo,LEI,29,deplacer,indetermine,spatial,,bifurcation,ce que tu cherches ici a peut-être déjà changé de place
+29,duo,SOREL,3,contester,image_representation,philosophique; perceptif,,bifurcation,"le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+29,duo,LEI,5,deplacer,position,spatial; affectif,,bifurcation,ce n’est pas toi qui manques... c’est la place que tu crois occuper
+30,solo,SOREL,4,contester,regard; dispositif; retour_coincidence,perceptif,,bifurcation,la circularité du regard est ici rendue structurellement impossible
+31,duo,SOREL,18,contester,dispositif,technique; philosophique,,prolongement,la résolution est empêchée par la condition même du dispositif
+31,duo,LEI,19,deplacer,regard; sujet_observateur,perceptif,,bifurcation,tu es déjà engagé... avant même de regarder
+32,duo,LEI,26,deplacer,distance,indéterminé,,bifurcation,la séparation reste... même quand tu t’en approches
+32,duo,SOREL,17,contester,dispositif,technique,,bifurcation,l’identification fonctionne comme une opération toujours incomplète
+33,duo,LEI,10,deplacer,indetermine,spatial,,bifurcation,le point existe... mais il ne t’est jamais donné
+33,duo,SOREL,31,rompre,rupture_totalite,philosophique,,interruption,il n'y a pas de monde comme totalité
+34,duo,LEI,16,deplacer,indetermine,indéterminé,,bifurcation,ce qui te dépasse agit déjà en toi...
+34,duo,SOREL,12,contester,regard; absence_presence; image_representation; sujet_observateur,perceptif,,bifurcation,la représentation suppose ici l’effacement de celui qui regarde
+35,silence,,,silence,,,,silence,[silence]
+36,duo,LEI,32,rompre,rupture_totalite,rupture,,interruption,attends... non
+36,duo,SOREL,10,contester,dispositif; image_representation,indéterminé,,bifurcation,la transparence supposée est ici structurellement impossible
+37,duo,LEI,4,deplacer,retour_coincidence,indéterminé,,bifurcation,le retour a lieu... mais pas dans ta direction
+37,duo,SOREL,5,contester,dispositif; sujet_observateur,technique; philosophique,,bifurcation,"le sujet n’est pas absent, il est rendu inopérant par le dispositif"
+38,duo,LEI,14,deplacer,regard; absence_presence,philosophique; perceptif,,bifurcation,l’absence est déjà là... avant ton regard
+38,duo,SOREL,14,rompre,rupture_totalite,technique; rupture,,interruption,il faudrait probablement recommencer... ou simplement recharger la page?
+39,duo,SOREL,29,contester,indetermine,philosophique,,bifurcation,la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+39,duo,LEI,12,deplacer,dispositif,spatial,,bifurcation,le cadre agit... avant que tu n’y entres
+40,duo,SOREL,9,contester,absence_presence; sujet_observateur,philosophique,,bifurcation,la visibilité repose ici sur une exclusion constitutive du sujet
+40,duo,LEI,15,deplacer,regard,perceptif,,bifurcation,tu ne peux pas confirmer ce que tu vois
+41,solo,LEI,27,deplacer,sujet_observateur,spatial; affectif,,bifurcation,tu es là... et déjà ailleurs
+42,duo,SOREL,22,contester,dispositif; retour_coincidence,technique; philosophique,,bifurcation,la coïncidence est annulée par le fonctionnement du dispositif
+42,duo,LEI,24,deplacer,position,spatial,,bifurcation,aucun point de départ ne t’est accessible
+43,solo,LEI,21,deplacer,retour_coincidence,indéterminé,,bifurcation,tu ne peux pas revenir sur ce qui est déjà là
+44,duo,SOREL,2,contester,absence_presence,philosophique; perceptif,,bifurcation,la présence visible suppose la suppression de ce qui devrait la garantir
+44,duo,LEI,6,deplacer,regard; position; sujet_observateur; transformation,spatial; perceptif,,bifurcation,tu regardes depuis un point déjà déplacé
+45,solo,SOREL,25,contester,dispositif,technique,,bifurcation,l’appropriation est neutralisée par la structure du dispositif
+46,silence,,,silence,,,,silence,[silence]
+47,solo,LEI,18,deplacer,regard,perceptif,,bifurcation,tu ne peux pas t’installer dans ce que tu vois
+48,duo,SOREL,13,decrire,indetermine,indéterminé,,bifurcation,ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+48,duo,LEI,2,deplacer,regard,perceptif,,bifurcation,ce que tu vois se décide... avant ton regard
+49,solo,LEI,3,contester,image_representation,perceptif,,bifurcation,la netteté serait un contresens ici...
+50,solo,LEI,28,deplacer,regard,spatial; perceptif,,bifurcation,tu crois regarder quelque chose... mais ça continue ailleurs
+51,duo,SOREL,30,contester,dispositif,technique; philosophique,,bifurcation,le dispositif annule les distinctions qu’il semblait produire
+51,duo,LEI,13,deplacer,sujet_observateur,indéterminé,,bifurcation,tu es pris dans ce qui ne te renvoie rien
+52,duo,LEI,1,deplacer,position; sujet_observateur,spatial,,déplacement,tu arrives... quand la position n’est déjà plus disponible
+52,duo,SOREL,3,contester,image_representation,philosophique; perceptif,,bifurcation,"le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+53,solo,SOREL,15,decrire,distance,philosophique,,bifurcation,l’expérience dépend d’une extériorité irréductible
+54,solo,LEI,17,deplacer,distance,spatial,,déplacement,la distance est déjà en place... avant ton geste
+55,duo,SOREL,1,contester,image_representation,philosophique; perceptif,,bifurcation,"tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
+55,duo,LEI,25,deplacer,indetermine,indéterminé,,bifurcation,tu peux te reconnaître... sans jamais t’y fixer
+56,solo,SOREL,8,contester,dispositif; distance,technique; spatial,,bifurcation,il n’y a jamais eu de point extérieur à ce dispositif
+57,duo,SOREL,17,contester,dispositif,technique,,contestation,l’identification fonctionne comme une opération toujours incomplète
+57,duo,LEI,30,deplacer,retour_coincidence,indéterminé,,bifurcation,le retour existe... mais ne revient pas
+58,duo,LEI,22,deplacer+contester,regard,perceptif,,bifurcation,le regard ne coïncide jamais avec ce qu’il voit
+58,duo,SOREL,16,contester,distance,indéterminé,,bifurcation,la proximité perceptive est une illusion produite
+59,duo,SOREL,28,rompre,indetermine,spatial,,interruption,la critique ne trouve plus de point d’appui
+59,duo,LEI,20,deplacer,sujet_observateur,indéterminé,,bifurcation,tu arrives après que quelque chose a déjà commencé à se décider
+60,duo,SOREL,10,contester,dispositif; image_representation,indéterminé,,bifurcation,la transparence supposée est ici structurellement impossible
+60,duo,LEI,5,deplacer,position,spatial; affectif,,bifurcation,ce n’est pas toi qui manques... c’est la place que tu crois occuper
+61,duo,SOREL,14,rompre,rupture_totalite,technique; rupture,,interruption,il faudrait probablement recommencer... ou simplement recharger la page?
+61,duo,LEI,26,deplacer,distance,indéterminé,,bifurcation,la séparation reste... même quand tu t’en approches
+62,duo,LEI,32,rompre,rupture_totalite,rupture,,interruption,attends... non
+62,duo,SOREL,5,contester,dispositif; sujet_observateur,technique; philosophique,,bifurcation,"le sujet n’est pas absent, il est rendu inopérant par le dispositif"
+63,solo,SOREL,24,contester,indetermine,philosophique,,bifurcation,la tension n’est pas un effet mais une condition
+64,solo,LEI,11,deplacer,regard,perceptif,,bifurcation,tu vois... mais depuis un décalage irréductible
+65,silence,,,silence,,,,silence,[silence]
+66,duo,LEI,31,suspendre,indetermine,indéterminé,,interruption,tu étais là il y a une seconde...
+66,duo,SOREL,12,contester,regard; absence_presence; image_representation; sujet_observateur,perceptif,,bifurcation,la représentation suppose ici l’effacement de celui qui regarde
+67,duo,LEI,23,deplacer,regard; distance,spatial; perceptif,,prolongement,tu restes dehors... même en regardant
+67,duo,SOREL,7,decrire,transformation,philosophique,,bifurcation,la stabilité apparente masque une transformation des conditions
+68,duo,LEI,9,deplacer,regard,spatial,,bifurcation,ce que tu perçois se forme... ailleurs que là où tu te tiens
+68,duo,SOREL,31,rompre,rupture_totalite,philosophique,,interruption,il n'y a pas de monde comme totalité
+69,solo,SOREL,20,contester,dispositif,technique; philosophique,,bifurcation,l’origine est neutralisée par la logique du dispositif
+70,duo,LEI,10,deplacer,indetermine,spatial,,bifurcation,le point existe... mais il ne t’est jamais donné
+70,duo,SOREL,4,contester,regard; dispositif; retour_coincidence,perceptif,,bifurcation,la circularité du regard est ici rendue structurellement impossible
+71,solo,SOREL,23,rompre,rupture_totalite,rupture,,interruption,"nous avons perdu le fil, semble-t-il"
+72,duo,LEI,14,deplacer,regard; absence_presence,philosophique; perceptif,,bifurcation,l’absence est déjà là... avant ton regard
+72,duo,SOREL,26,decrire,indetermine,indéterminé,,bifurcation,la forme excède toujours ce qu’elle prétend être
+73,duo,LEI,4,deplacer,retour_coincidence,indéterminé,,bifurcation,le retour a lieu... mais pas dans ta direction
+73,duo,SOREL,25,contester,dispositif,technique,,bifurcation,l’appropriation est neutralisée par la structure du dispositif
+74,solo,SOREL,29,contester,indetermine,philosophique,,bifurcation,la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+75,solo,LEI,8,deplacer,dispositif,technique,,bifurcation,le système te précède désormais
+76,silence,,,silence,,,,silence,[silence]
+77,duo,SOREL,22,contester,dispositif; retour_coincidence,technique; philosophique,,contestation,la coïncidence est annulée par le fonctionnement du dispositif
+77,duo,LEI,25,deplacer,indetermine,indéterminé,,bifurcation,tu peux te reconnaître... sans jamais t’y fixer
+78,solo,SOREL,27,contester,regard; absence_presence,philosophique,,bifurcation,la condition de vision implique une perte préalable de présence
+79,duo,SOREL,6,contester,absence_presence,philosophique,,contestation,la présence est produite au prix de son propre effacement
+79,duo,LEI,27,deplacer,sujet_observateur,spatial; affectif,,bifurcation,tu es là... et déjà ailleurs
+80,duo,LEI,22,deplacer+contester,regard,perceptif,,bifurcation,le regard ne coïncide jamais avec ce qu’il voit
+80,duo,SOREL,18,contester,dispositif,technique; philosophique,,bifurcation,la résolution est empêchée par la condition même du dispositif

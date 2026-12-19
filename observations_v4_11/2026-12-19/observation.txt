@@ -1,0 +1,9 @@
+Cercle Specular — V4.11 expérimentale
+Date UTC : 2026-12-19
+Graine : 20261219000 (essai 1)
+Voix absentes : BLAKE, ANAYA
+Prises de parole : 120
+Répartition : {'LEI': 60, 'SOREL': 60}
+Silences : [1, 17, 22, 27, 35, 46, 65, 76]
+Corpus source generate_rss.py : lecture seule
+Prototype V4.10 et corpus source : inchangés
