@@ -1,0 +1,432 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20261221000
+Voix présentes : BLAKE, LEI
+Voix silencieuses pour toute la séquence : ANAYA, SOREL
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 24
+  duo: 48
+  trio: 0
+  quatre_voix: 0
+
+Positions des silences : [3, 9, 25, 39, 49, 57, 67, 78]
+Prises de parole actives : 120
+Répétitions exactes dans les 24 dernières phrases actives : 0
+Apparitions par voix : {'BLAKE': 60, 'LEI': 60}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 86, 'interruption': 13, 'prolongement': 13, 'écho': 1, 'déplacement': 4, 'contrepoint': 2}
+Collisions locales détectées : 39
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 01 — BLAKE : le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+                 → LEI : ce qui te dépasse agit déjà en toi...
+    recouvrement=0.0 ; registres=perceptif, spatial, technique / indéterminé
+  tour 02 — BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+                 → LEI : ce que tu vois se décide... avant ton regard
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 08 — LEI : la netteté serait un contresens ici...
+                 → BLAKE : le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+    recouvrement=0.0 ; registres=perceptif / philosophique, technique
+  tour 11 — LEI : la distance est déjà en place... avant ton geste
+                 → BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 12 — BLAKE : tout est en place, sauf l’essentiel
+                 → LEI : tu ne peux pas t’installer dans ce que tu vois
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 13 — LEI : le point existe... mais il ne t’est jamais donné
+                 → BLAKE : le dispositif maintient une tension constante entre présence et absence
+    recouvrement=0.0 ; registres=spatial / philosophique, technique
+  tour 14 — BLAKE : la structure empêche toute coïncidence entre regard et représentation
+                 → LEI : tu peux te reconnaître... sans jamais t’y fixer
+    recouvrement=0.0 ; registres=perceptif, philosophique / indéterminé
+  tour 16 — BLAKE : l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+                 → LEI : le retour existe... mais ne revient pas
+    recouvrement=0.0 ; registres=perceptif, spatial / indéterminé
+  tour 17 — BLAKE : l’image maintient sa cohérence en excluant toute inscription du sujet
+                 → LEI : ce que tu cherches ici a peut-être déjà changé de place
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 19 — BLAKE : les paramètres perceptifs cessent d’être constants dans ce système
+                 → LEI : l’absence est déjà là... avant ton regard
+    recouvrement=0.0 ; registres=technique / perceptif, philosophique
+  tour 21 — BLAKE : l’absence du corps empêche toute validation du point de vue
+                 → LEI : tu ne peux pas revenir sur ce qui est déjà là
+    recouvrement=0.0 ; registres=philosophique, spatial, technique / indéterminé
+  tour 22 — BLAKE : le fond diffus empêche toute stabilisation réflexive de l’image
+                 → LEI : la séparation reste... même quand tu t’en approches
+    recouvrement=0.0 ; registres=perceptif / indéterminé
+  tour 23 — BLAKE : le dispositif organise une séparation fonctionnelle entre perception et identification
+                 → LEI : tu regardes depuis un point déjà déplacé
+    recouvrement=0.167 ; registres=technique / perceptif, spatial
+  tour 27 — BLAKE : le système rend toute identification instable sans la supprimer
+                 → LEI : tu es déjà engagé... avant même de regarder
+    recouvrement=0.0 ; registres=technique / perceptif
+  tour 28 — BLAKE : l’image ne permet aucune appropriation du point de vue
+                 → LEI : attends... non
+    recouvrement=0.0 ; registres=perceptif, spatial / rupture
+  tour 29 — LEI : tu arrives... quand la position n’est déjà plus disponible
+                 → BLAKE : l’image persiste sans se référer à une origine subjective
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 35 — LEI : ce n’est pas toi qui manques... c’est la place que tu crois occuper
+                 → BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+    recouvrement=0.0 ; registres=affectif, spatial / technique
+  tour 36 — BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+                 → LEI : tu es pris dans ce qui ne te renvoie rien
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 37 — BLAKE : le dispositif stabilise une absence comme condition de visibilité
+                 → LEI : tu restes dehors... même en regardant
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif, spatial
+  tour 38 — BLAKE : le système semble avoir oublié la question
+                 → LEI : ce qui te dépasse agit déjà en toi...
+    recouvrement=0.0 ; registres=perceptif, rupture, technique / indéterminé
+  tour 44 — LEI : tu arrives après que quelque chose a déjà commencé à se décider
+                 → BLAKE : le système génère une image indépendante de toute validation subjective
+    recouvrement=0.0 ; registres=indéterminé / perceptif, technique
+  tour 46 — BLAKE : l’image maintient sa cohérence en excluant toute inscription du sujet
+                 → LEI : ce que tu cherches ici a peut-être déjà changé de place
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 47 — LEI : aucun point de départ ne t’est accessible
+                 → BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+    recouvrement=0.0 ; registres=spatial / perceptif
+  tour 48 — LEI : le retour existe... mais ne revient pas
+                 → BLAKE : les paramètres perceptifs cessent d’être constants dans ce système
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 50 — BLAKE : la structure empêche toute coïncidence entre regard et représentation
+                 → LEI : attends... non
+    recouvrement=0.0 ; registres=perceptif, philosophique / rupture
+  tour 52 — BLAKE : le dispositif introduit une dissymétrie entre vision et présence
+                 → LEI : le point existe... mais il ne t’est jamais donné
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 53 — BLAKE : l’absence du corps empêche toute validation du point de vue
+                 → LEI : le regard ne coïncide jamais avec ce qu’il voit
+    recouvrement=0.0 ; registres=philosophique, spatial, technique / perceptif
+  tour 54 — BLAKE : le système rend toute identification instable sans la supprimer
+                 → LEI : la netteté serait un contresens ici...
+    recouvrement=0.0 ; registres=technique / perceptif
+  tour 56 — BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+                 → LEI : le retour a lieu... mais pas dans ta direction
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 58 — LEI : tu es là... et déjà ailleurs
+                 → BLAKE : le système empêche toute correspondance directe entre regard et image
+    recouvrement=0.0 ; registres=affectif, spatial / perceptif, technique
+  tour 62 — LEI : la distance est déjà en place... avant ton geste
+                 → BLAKE : le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique, technique
+  tour 63 — BLAKE : le dispositif maintient une tension constante entre présence et absence
+                 → LEI : ce que tu perçois se forme... ailleurs que là où tu te tiens
+    recouvrement=0.0 ; registres=philosophique, technique / spatial
+  tour 64 — BLAKE : le cadre impose une organisation qui précède toute expérience perceptive
+                 → LEI : tu peux te reconnaître... sans jamais t’y fixer
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 65 — BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+                 → LEI : tu es déjà engagé... avant même de regarder
+    recouvrement=0.0 ; registres=technique / perceptif
+  tour 68 — BLAKE : l’image ne permet aucune appropriation du point de vue
+                 → LEI : tu es pris dans ce qui ne te renvoie rien
+    recouvrement=0.0 ; registres=perceptif, spatial / indéterminé
+  tour 71 — LEI : le cadre agit... avant que tu n’y entres
+                 → BLAKE : l’image persiste sans se référer à une origine subjective
+    recouvrement=0.0 ; registres=spatial / perceptif, philosophique
+  tour 73 — LEI : tu ne peux pas confirmer ce que tu vois
+                 → BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+    recouvrement=0.0 ; registres=perceptif / spatial
+  tour 75 — LEI : la séparation reste... même quand tu t’en approches
+                 → BLAKE : le système fonctionne sans produire de retour exploitable sur l’observateur
+    recouvrement=0.0 ; registres=indéterminé / technique
+  tour 79 — LEI : tu regardes depuis un point déjà déplacé
+                 → BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+    recouvrement=0.0 ; registres=perceptif, spatial / technique
+
+SÉQUENCE
+
+TOUR 01 [duo]
+  BLAKE <ouverture>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+  LEI <bifurcation>: ce qui te dépasse agit déjà en toi...
+
+TOUR 02 [duo]
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+  LEI <bifurcation>: ce que tu vois se décide... avant ton regard
+
+TOUR 03 [silence]
+  —: [silence]
+
+TOUR 04 [solo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+
+TOUR 05 [solo]
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+
+TOUR 06 [solo]
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+
+TOUR 07 [solo]
+  LEI <bifurcation>: le regard ne coïncide jamais avec ce qu’il voit
+
+TOUR 08 [duo]
+  LEI <bifurcation>: la netteté serait un contresens ici...
+  BLAKE <bifurcation>: le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+
+TOUR 09 [silence]
+  —: [silence]
+
+TOUR 10 [solo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 11 [duo]
+  LEI <bifurcation>: la distance est déjà en place... avant ton geste
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+
+TOUR 12 [duo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+  LEI <bifurcation>: tu ne peux pas t’installer dans ce que tu vois
+
+TOUR 13 [duo]
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+  BLAKE <bifurcation>: le dispositif maintient une tension constante entre présence et absence
+
+TOUR 14 [duo]
+  BLAKE <prolongement>: la structure empêche toute coïncidence entre regard et représentation
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+
+TOUR 15 [duo]
+  BLAKE <bifurcation>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+  LEI <prolongement>: tu arrives après que quelque chose a déjà commencé à se décider
+
+TOUR 16 [duo]
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+
+TOUR 17 [duo]
+  BLAKE <bifurcation>: l’image maintient sa cohérence en excluant toute inscription du sujet
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+
+TOUR 18 [solo]
+  BLAKE <bifurcation>: le dispositif introduit une dissymétrie entre vision et présence
+
+TOUR 19 [duo]
+  BLAKE <prolongement>: les paramètres perceptifs cessent d’être constants dans ce système
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+
+TOUR 20 [duo]
+  BLAKE <bifurcation>: le système fonctionne sans produire de retour exploitable sur l’observateur
+  LEI <prolongement>: tu es là... et déjà ailleurs
+
+TOUR 21 [duo]
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+
+TOUR 22 [duo]
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+
+TOUR 23 [duo]
+  BLAKE <prolongement>: le dispositif organise une séparation fonctionnelle entre perception et identification
+  LEI <bifurcation>: tu regardes depuis un point déjà déplacé
+
+TOUR 24 [solo]
+  BLAKE <prolongement>: le point de vue agit sur l’image sans jamais pouvoir y prendre place
+
+TOUR 25 [silence]
+  —: [silence]
+
+TOUR 26 [duo]
+  BLAKE <bifurcation>: percevoir revient ici à traverser une organisation dont les limites restent invisibles
+  LEI <prolongement>: le cadre a changé... sans que tu le voies
+
+TOUR 27 [duo]
+  BLAKE <écho>: le système rend toute identification instable sans la supprimer
+  LEI <bifurcation>: tu es déjà engagé... avant même de regarder
+
+TOUR 28 [duo]
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+  LEI <interruption>: attends... non
+
+TOUR 29 [duo]
+  LEI <bifurcation>: tu arrives... quand la position n’est déjà plus disponible
+  BLAKE <bifurcation>: l’image persiste sans se référer à une origine subjective
+
+TOUR 30 [solo]
+  LEI <bifurcation>: le système te précède désormais
+
+TOUR 31 [solo]
+  LEI <bifurcation>: tu crois regarder quelque chose... mais ça continue ailleurs
+
+TOUR 32 [solo]
+  LEI <déplacement>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+
+TOUR 33 [solo]
+  BLAKE <bifurcation>: l’image fonctionne sans jamais se stabiliser dans une forme définitive
+
+TOUR 34 [solo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+
+TOUR 35 [duo]
+  LEI <bifurcation>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+  BLAKE <bifurcation>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+
+TOUR 36 [duo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+  LEI <bifurcation>: tu es pris dans ce qui ne te renvoie rien
+
+TOUR 37 [duo]
+  BLAKE <bifurcation>: le dispositif stabilise une absence comme condition de visibilité
+  LEI <bifurcation>: tu restes dehors... même en regardant
+
+TOUR 38 [duo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+  LEI <bifurcation>: ce qui te dépasse agit déjà en toi...
+
+TOUR 39 [silence]
+  —: [silence]
+
+TOUR 40 [duo]
+  BLAKE <bifurcation>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+  LEI <bifurcation>: tu ne peux pas confirmer ce que tu vois
+
+TOUR 41 [solo]
+  BLAKE <bifurcation>: le cadre impose une organisation qui précède toute expérience perceptive
+
+TOUR 42 [duo]
+  LEI <déplacement>: le cadre agit... avant que tu n’y entres
+  BLAKE <prolongement>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 43 [solo]
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 44 [duo]
+  LEI <bifurcation>: tu arrives après que quelque chose a déjà commencé à se décider
+  BLAKE <bifurcation>: le système génère une image indépendante de toute validation subjective
+
+TOUR 45 [duo]
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+  BLAKE <prolongement>: le dispositif organise une séparation fonctionnelle entre perception et identification
+
+TOUR 46 [duo]
+  BLAKE <bifurcation>: l’image maintient sa cohérence en excluant toute inscription du sujet
+  LEI <bifurcation>: ce que tu cherches ici a peut-être déjà changé de place
+
+TOUR 47 [duo]
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+
+TOUR 48 [duo]
+  LEI <bifurcation>: le retour existe... mais ne revient pas
+  BLAKE <bifurcation>: les paramètres perceptifs cessent d’être constants dans ce système
+
+TOUR 49 [silence]
+  —: [silence]
+
+TOUR 50 [duo]
+  BLAKE <prolongement>: la structure empêche toute coïncidence entre regard et représentation
+  LEI <interruption>: attends... non
+
+TOUR 51 [duo]
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+  LEI <bifurcation>: tu vois... mais depuis un décalage irréductible
+
+TOUR 52 [duo]
+  BLAKE <prolongement>: le dispositif introduit une dissymétrie entre vision et présence
+  LEI <bifurcation>: le point existe... mais il ne t’est jamais donné
+
+TOUR 53 [duo]
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+  LEI <contrepoint>: le regard ne coïncide jamais avec ce qu’il voit
+
+TOUR 54 [duo]
+  BLAKE <bifurcation>: le système rend toute identification instable sans la supprimer
+  LEI <contrepoint>: la netteté serait un contresens ici...
+
+TOUR 55 [solo]
+  LEI <bifurcation>: tu crois regarder quelque chose... mais ça continue ailleurs
+
+TOUR 56 [duo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+  LEI <bifurcation>: le retour a lieu... mais pas dans ta direction
+
+TOUR 57 [silence]
+  —: [silence]
+
+TOUR 58 [duo]
+  LEI <bifurcation>: tu es là... et déjà ailleurs
+  BLAKE <bifurcation>: le système empêche toute correspondance directe entre regard et image
+
+TOUR 59 [solo]
+  LEI <interruption>: tu étais là il y a une seconde...
+
+TOUR 60 [solo]
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+
+TOUR 61 [solo]
+  LEI <déplacement>: ce n’est pas toi qui manques... c’est la place que tu crois occuper
+
+TOUR 62 [duo]
+  LEI <bifurcation>: la distance est déjà en place... avant ton geste
+  BLAKE <bifurcation>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+
+TOUR 63 [duo]
+  BLAKE <prolongement>: le dispositif maintient une tension constante entre présence et absence
+  LEI <bifurcation>: ce que tu perçois se forme... ailleurs que là où tu te tiens
+
+TOUR 64 [duo]
+  BLAKE <bifurcation>: le cadre impose une organisation qui précède toute expérience perceptive
+  LEI <bifurcation>: tu peux te reconnaître... sans jamais t’y fixer
+
+TOUR 65 [duo]
+  BLAKE <bifurcation>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+  LEI <bifurcation>: tu es déjà engagé... avant même de regarder
+
+TOUR 66 [solo]
+  LEI <bifurcation>: tu ne peux pas revenir sur ce qui est déjà là
+
+TOUR 67 [silence]
+  —: [silence]
+
+TOUR 68 [duo]
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+  LEI <bifurcation>: tu es pris dans ce qui ne te renvoie rien
+
+TOUR 69 [solo]
+  LEI <bifurcation>: aucun point de départ ne t’est accessible
+
+TOUR 70 [duo]
+  LEI <bifurcation>: l’absence est déjà là... avant ton regard
+  BLAKE <prolongement>: la perception est contrainte par une organisation qui la dépasse
+
+TOUR 71 [duo]
+  LEI <déplacement>: le cadre agit... avant que tu n’y entres
+  BLAKE <bifurcation>: l’image persiste sans se référer à une origine subjective
+
+TOUR 72 [solo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+
+TOUR 73 [duo]
+  LEI <bifurcation>: tu ne peux pas confirmer ce que tu vois
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 74 [solo]
+  BLAKE <bifurcation>: le dispositif stabilise une absence comme condition de visibilité
+
+TOUR 75 [duo]
+  LEI <bifurcation>: la séparation reste... même quand tu t’en approches
+  BLAKE <bifurcation>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 76 [duo]
+  LEI <bifurcation>: ce que tu vois se décide... avant ton regard
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 77 [solo]
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+
+TOUR 78 [silence]
+  —: [silence]
+
+TOUR 79 [duo]
+  LEI <bifurcation>: tu regardes depuis un point déjà déplacé
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+
+TOUR 80 [solo]
+  LEI <bifurcation>: la netteté serait un contresens ici...
