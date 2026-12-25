@@ -1,26 +1,22 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "version": "V4.11 expérimentale",
-  "seed": 20261224000,
+  "seed": 20261225000,
   "absent_voices": [
-    "BLAKE"
+    "LEI"
   ],
   "turns": [
     {
       "turn": 1,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "les deux coexistent sans se résoudre"
+          "text": "peut-être que c’était déjà fini"
         },
         {
-          "voice": "LEI",
-          "text": "la distance est déjà en place... avant ton geste"
-        },
-        {
-          "voice": "SOREL",
-          "text": "la représentation suppose ici l’effacement de celui qui regarde"
+          "voice": "BLAKE",
+          "text": "le point de vue agit sur l’image sans jamais pouvoir y prendre place"
         }
       ]
     },
@@ -29,12 +25,12 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "l’appropriation est neutralisée par la structure du dispositif"
+          "voice": "ANAYA",
+          "text": "ce dehors t’habite déjà"
         },
         {
-          "voice": "LEI",
-          "text": "tu arrives après que quelque chose a déjà commencé à se décider"
+          "voice": "BLAKE",
+          "text": "le système empêche toute correspondance directe entre regard et image"
         }
       ]
     },
@@ -44,11 +40,11 @@
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tu habites cette distance"
+          "text": "ce qui apparaît ne demande rien et pourtant te traverse"
         },
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas confirmer ce que tu vois"
+          "voice": "SOREL",
+          "text": "nous avons perdu le fil, semble-t-il"
         }
       ]
     },
@@ -57,98 +53,85 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "le dispositif annule les distinctions qu’il semblait produire"
-        },
-        {
-          "voice": "LEI",
-          "text": "attends... non"
+          "voice": "BLAKE",
+          "text": "les paramètres perceptifs cessent d’être constants dans ce système"
         },
         {
           "voice": "ANAYA",
-          "text": "ce que tu perds te relie autrement"
+          "text": "nous y étions presque"
+        },
+        {
+          "voice": "SOREL",
+          "text": "la transparence supposée est ici structurellement impossible"
         }
       ]
     },
     {
       "turn": 5,
-      "type": "duo",
+      "type": "trio",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "la proximité perceptive est une illusion produite"
+          "voice": "BLAKE",
+          "text": "l’image persiste sans se référer à une origine subjective"
         },
         {
-          "voice": "LEI",
-          "text": "tu regardes depuis un point déjà déplacé"
+          "voice": "ANAYA",
+          "text": "le cercle existe... mais il ne se referme pas sur toi"
+        },
+        {
+          "voice": "SOREL",
+          "text": "la circularité du regard est ici rendue structurellement impossible"
         }
       ]
     },
     {
       "turn": 6,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "le retour a lieu... mais pas dans ta direction"
-        },
-        {
-          "voice": "SOREL",
-          "text": "il faudrait probablement recommencer... ou simplement recharger la page?"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "ce dehors t’habite déjà"
-        }
-      ]
+      "type": "silence",
+      "entries": []
     },
     {
       "turn": 7,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu peux te reconnaître... sans jamais t’y fixer"
+          "voice": "BLAKE",
+          "text": "aucune position d’observation ne reste suffisamment stable pour devenir un point de référence"
         },
         {
           "voice": "SOREL",
-          "text": "il n’y a jamais eu de point extérieur à ce dispositif"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tout continue... sans fin stable"
+          "text": "la présence est produite au prix de son propre effacement"
         }
       ]
     },
     {
       "turn": 8,
-      "type": "duo",
+      "type": "trio",
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la circularité du regard est ici rendue structurellement impossible"
+          "text": "la forme excède toujours ce qu’elle prétend être"
         },
         {
           "voice": "ANAYA",
-          "text": "ce qui apparaît t’inclut... sans jamais te contenir"
+          "text": "ce que tu perds te relie autrement"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet"
         }
       ]
     },
     {
       "turn": 9,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "tu arrives dans quelque chose qui était déjà en train de devenir"
-        },
-        {
           "voice": "SOREL",
-          "text": "la tension n’est pas un effet mais une condition"
+          "text": "la critique ne trouve plus de point d’appui"
         },
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas revenir sur ce qui est déjà là"
+          "voice": "BLAKE",
+          "text": "le système génère une image indépendante de toute validation subjective"
         }
       ]
     },
@@ -158,21 +141,29 @@
       "entries": [
         {
           "voice": "SOREL",
-          "text": "l’expérience dépend d’une extériorité irréductible"
+          "text": "il n’y a jamais eu de point extérieur à ce dispositif"
         },
         {
-          "voice": "LEI",
-          "text": "le cadre agit... avant que tu n’y entres"
+          "voice": "BLAKE",
+          "text": "tout est en place, sauf l’essentiel"
         }
       ]
     },
     {
       "turn": 11,
-      "type": "solo",
+      "type": "trio",
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la présence est produite au prix de son propre effacement"
+          "text": "la visibilité repose ici sur une exclusion constitutive du sujet"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tu passes... sans pouvoir retenir"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif stabilise une absence comme condition de visibilité"
         }
       ]
     },
@@ -186,52 +177,44 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "la distance ne sépare pas... elle transforme"
-        },
-        {
-          "voice": "LEI",
-          "text": "l’absence est déjà là... avant ton regard"
-        },
-        {
           "voice": "SOREL",
-          "text": "la transparence supposée est ici structurellement impossible"
+          "text": "l’appropriation est neutralisée par la structure du dispositif"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tout reste... mais autrement"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’absence du corps empêche toute validation du point de vue"
         }
       ]
     },
     {
       "turn": 14,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "tu passes... sans pouvoir retenir"
-        },
-        {
-          "voice": "LEI",
-          "text": "le point existe... mais il ne t’est jamais donné"
-        },
-        {
           "voice": "SOREL",
-          "text": "l’origine est neutralisée par la logique du dispositif"
+          "text": "la proximité perceptive est une illusion produite"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le fond diffus empêche toute stabilisation réflexive de l’image"
         }
       ]
     },
     {
       "turn": 15,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "tu es en mouvement dans ce qui te définit"
-        },
-        {
           "voice": "SOREL",
-          "text": "la distinction ne disparaît pas ; elle cesse simplement de produire ses effets"
+          "text": "la condition de vision implique une perte préalable de présence"
         },
         {
-          "voice": "LEI",
-          "text": "ce n’est pas toi qui manques... c’est la place que tu crois occuper"
+          "voice": "BLAKE",
+          "text": "le dispositif fonctionne. c’est déjà beaucoup"
         }
       ]
     },
@@ -240,45 +223,41 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "il n'y a pas de monde comme totalité"
+          "voice": "ANAYA",
+          "text": "tu es présent... autrement que visible"
         },
         {
-          "voice": "ANAYA",
-          "text": "la surface ne fixe rien... elle laisse passer"
+          "voice": "BLAKE",
+          "text": "percevoir revient ici à traverser une organisation dont les limites restent invisibles"
         }
       ]
     },
     {
       "turn": 17,
-      "type": "silence",
-      "entries": []
-    },
-    {
-      "turn": 18,
       "type": "duo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "l’identification fonctionne comme une opération toujours incomplète"
+          "voice": "BLAKE",
+          "text": "le système fonctionne sans produire de retour exploitable sur l’observateur"
         },
         {
-          "voice": "LEI",
-          "text": "tu es là... et déjà ailleurs"
+          "voice": "SOREL",
+          "text": "la tension n’est pas un effet mais une condition"
         }
       ]
     },
     {
+      "turn": 18,
+      "type": "silence",
+      "entries": []
+    },
+    {
       "turn": 19,
-      "type": "duo",
+      "type": "solo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
-        },
-        {
-          "voice": "LEI",
-          "text": "la distance est déjà en place... avant ton geste"
+          "voice": "BLAKE",
+          "text": "le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet"
         }
       ]
     },
@@ -287,12 +266,12 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu es déjà engagé... avant même de regarder"
+          "voice": "ANAYA",
+          "text": "ce dehors t’habite déjà"
         },
         {
           "voice": "SOREL",
-          "text": "la coïncidence est annulée par le fonctionnement du dispositif"
+          "text": "il faudrait probablement recommencer... ou simplement recharger la page?"
         }
       ]
     },
@@ -301,72 +280,63 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "ce qui semble proche est déjà ailleurs"
-        },
-        {
-          "voice": "LEI",
-          "text": "tu ne peux pas t’installer dans ce que tu vois"
-        },
-        {
           "voice": "SOREL",
-          "text": "nous avons perdu le fil, semble-t-il"
+          "text": "la distinction ne disparaît pas ; elle cesse simplement de produire ses effets"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’image fonctionne sans jamais se stabiliser dans une forme définitive"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "ce qui précède te porte sans se montrer"
         }
       ]
     },
     {
       "turn": 22,
-      "type": "solo",
+      "type": "duo",
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la présence visible suppose la suppression de ce qui devrait la garantir"
+          "text": "le sujet n’est pas absent, il est rendu inopérant par le dispositif"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "la surface relie sans jamais fixer"
         }
       ]
     },
     {
       "turn": 23,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "tu restes dehors... même en regardant"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu es là, mais déjà déplacé dans ce qui apparaît"
-        }
-      ]
+      "type": "silence",
+      "entries": []
     },
     {
       "turn": 24,
       "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu es pris dans ce qui ne te renvoie rien"
+          "voice": "SOREL",
+          "text": "la présence visible suppose la suppression de ce qui devrait la garantir"
         },
         {
-          "voice": "SOREL",
-          "text": "le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+          "voice": "ANAYA",
+          "text": "tu habites cette distance"
         }
       ]
     },
     {
       "turn": 25,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "ce qui t’accueille ne demande pas que tu sois visible"
+          "voice": "BLAKE",
+          "text": "la perception est contrainte par une organisation qui la dépasse"
         },
         {
           "voice": "SOREL",
-          "text": "la résolution est empêchée par la condition même du dispositif"
-        },
-        {
-          "voice": "LEI",
-          "text": "tu étais là il y a une seconde..."
+          "text": "la présence est produite au prix de son propre effacement"
         }
       ]
     },
@@ -375,16 +345,16 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu vois... mais depuis un décalage irréductible"
-        },
-        {
           "voice": "SOREL",
-          "text": "la forme excède toujours ce qu’elle prétend être"
+          "text": "ce qui apparaît ne peut être séparé de ce qui lui fait défaut"
         },
         {
           "voice": "ANAYA",
-          "text": "la surface relie sans jamais fixer"
+          "text": "ce qui manque ouvre un passage"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif maintient une tension constante entre présence et absence"
         }
       ]
     },
@@ -394,58 +364,67 @@
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la visibilité repose ici sur une exclusion constitutive du sujet"
+          "text": "la coïncidence est annulée par le fonctionnement du dispositif"
         },
         {
-          "voice": "LEI",
-          "text": "attends... non"
+          "voice": "BLAKE",
+          "text": "aucune position d’observation ne reste suffisamment stable pour devenir un point de référence"
         }
       ]
     },
     {
       "turn": 28,
-      "type": "trio",
+      "type": "solo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas revenir sur ce qui est déjà là"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "la position devient un passage que tu ne peux pas fixer"
-        },
-        {
-          "voice": "SOREL",
-          "text": "l’appropriation est neutralisée par la structure du dispositif"
+          "voice": "BLAKE",
+          "text": "le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel"
         }
       ]
     },
     {
       "turn": 29,
-      "type": "silence",
-      "entries": []
-    },
-    {
-      "turn": 30,
       "type": "duo",
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la condition de vision implique une perte préalable de présence"
+          "text": "la résolution est empêchée par la condition même du dispositif"
         },
         {
-          "voice": "LEI",
-          "text": "la séparation reste... même quand tu t’en approches"
+          "voice": "ANAYA",
+          "text": "tu arrives dans quelque chose qui était déjà en train de devenir"
+        }
+      ]
+    },
+    {
+      "turn": 30,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "BLAKE",
+          "text": "l’image persiste sans se référer à une origine subjective"
+        },
+        {
+          "voice": "SOREL",
+          "text": "l’identification fonctionne comme une opération toujours incomplète"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "ce qui apparaît ne demande rien et pourtant te traverse"
         }
       ]
     },
     {
       "turn": 31,
-      "type": "solo",
+      "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "ce que tu vois se décide... avant ton regard"
+          "voice": "BLAKE",
+          "text": "la structure empêche toute coïncidence entre regard et représentation"
+        },
+        {
+          "voice": "SOREL",
+          "text": "nous avons perdu le fil, semble-t-il"
         }
       ]
     },
@@ -454,109 +433,40 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "ce qui apparaît ne peut être séparé de ce qui lui fait défaut"
-        },
-        {
           "voice": "ANAYA",
-          "text": "peut-être que c’était déjà fini"
+          "text": "ce qui apparaît t’inclut... sans jamais te contenir"
         },
         {
-          "voice": "LEI",
-          "text": "le cadre a changé... sans que tu le voies"
+          "voice": "SOREL",
+          "text": "la représentation suppose ici l’effacement de celui qui regarde"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le système rend toute identification instable sans la supprimer"
         }
       ]
     },
     {
       "turn": 33,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "la transparence supposée est ici structurellement impossible"
-        },
-        {
-          "voice": "LEI",
-          "text": "ce que tu perçois se forme... ailleurs que là où tu te tiens"
+          "voice": "BLAKE",
+          "text": "le dispositif organise une séparation fonctionnelle entre perception et identification"
         },
         {
           "voice": "ANAYA",
-          "text": "tu es présent... autrement que visible"
+          "text": "les deux coexistent sans se résoudre"
         }
       ]
     },
     {
       "turn": 34,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "tu fais déjà partie de ce qui te dépasse"
-        },
-        {
-          "voice": "LEI",
-          "text": "tu vois... mais depuis un décalage irréductible"
-        },
-        {
-          "voice": "SOREL",
-          "text": "le dispositif annule les distinctions qu’il semblait produire"
-        }
-      ]
-    },
-    {
-      "turn": 35,
-      "type": "solo",
-      "entries": [
-        {
-          "voice": "SOREL",
-          "text": "la critique ne trouve plus de point d’appui"
-        }
-      ]
-    },
-    {
-      "turn": 36,
       "type": "duo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tu avances dans ce qui ne revient pas"
-        },
-        {
-          "voice": "LEI",
-          "text": "tu arrives... quand la position n’est déjà plus disponible"
-        }
-      ]
-    },
-    {
-      "turn": 37,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "ce que tu perds te relie autrement"
-        },
-        {
-          "voice": "LEI",
-          "text": "aucun point de départ ne t’est accessible"
-        }
-      ]
-    },
-    {
-      "turn": 38,
-      "type": "silence",
-      "entries": []
-    },
-    {
-      "turn": 39,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "ce qui manque ouvre un passage"
-        },
-        {
-          "voice": "LEI",
-          "text": "ce qui te dépasse agit déjà en toi..."
+          "text": "tu es séparé... sans être isolé"
         },
         {
           "voice": "SOREL",
@@ -565,16 +475,82 @@
       ]
     },
     {
-      "turn": 40,
+      "turn": 35,
       "type": "duo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tu habites cette distance"
+          "text": "tu es en mouvement dans ce qui te définit"
         },
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas confirmer ce que tu vois"
+          "voice": "BLAKE",
+          "text": "l’image dépend d’un point de vue qui ne peut pas s’y intégrer"
+        }
+      ]
+    },
+    {
+      "turn": 36,
+      "type": "solo",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "la position devient un passage que tu ne peux pas fixer"
+        }
+      ]
+    },
+    {
+      "turn": 37,
+      "type": "duo",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "la visibilité repose ici sur une exclusion constitutive du sujet"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le système fonctionne sans produire de retour exploitable sur l’observateur"
+        }
+      ]
+    },
+    {
+      "turn": 38,
+      "type": "duo",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "l’origine est neutralisée par la logique du dispositif"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’image se maintient sans jamais intégrer celui qui la perçoit"
+        }
+      ]
+    },
+    {
+      "turn": 39,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif stabilise une absence comme condition de visibilité"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "la distance ne sépare pas... elle transforme"
+        },
+        {
+          "voice": "SOREL",
+          "text": "le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+        }
+      ]
+    },
+    {
+      "turn": 40,
+      "type": "solo",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
         }
       ]
     },
@@ -584,21 +560,29 @@
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la présence est produite au prix de son propre effacement"
+          "text": "la stabilité apparente masque une transformation des conditions"
         },
         {
-          "voice": "LEI",
-          "text": "le retour existe... mais ne revient pas"
+          "voice": "ANAYA",
+          "text": "nous y étions presque"
         }
       ]
     },
     {
       "turn": 42,
-      "type": "solo",
+      "type": "trio",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "le retour a lieu... mais pas dans ta direction"
+          "voice": "ANAYA",
+          "text": "tu fais déjà partie de ce qui te dépasse"
+        },
+        {
+          "voice": "SOREL",
+          "text": "le dispositif annule les distinctions qu’il semblait produire"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le fond diffus empêche toute stabilisation réflexive de l’image"
         }
       ]
     },
@@ -608,25 +592,29 @@
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tout commence... sans commencer"
+          "text": "tu es là, mais déjà déplacé dans ce qui apparaît"
         },
         {
-          "voice": "SOREL",
-          "text": "le sujet n’est pas absent, il est rendu inopérant par le dispositif"
+          "voice": "BLAKE",
+          "text": "le point de vue agit sur l’image sans jamais pouvoir y prendre place"
         }
       ]
     },
     {
       "turn": 44,
-      "type": "duo",
+      "type": "trio",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "la distinction ne disparaît pas ; elle cesse simplement de produire ses effets"
+          "voice": "ANAYA",
+          "text": "tout continue... sans fin stable"
         },
         {
-          "voice": "LEI",
-          "text": "tu es pris dans ce qui ne te renvoie rien"
+          "voice": "BLAKE",
+          "text": "le système semble avoir oublié la question"
+        },
+        {
+          "voice": "SOREL",
+          "text": "l’expérience dépend d’une extériorité irréductible"
         }
       ]
     },
@@ -635,180 +623,160 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "le point existe... mais il ne t’est jamais donné"
+          "voice": "BLAKE",
+          "text": "l’image ne permet aucune appropriation du point de vue"
         },
         {
-          "voice": "SOREL",
-          "text": "la stabilité apparente masque une transformation des conditions"
+          "voice": "ANAYA",
+          "text": "peut-être que c’était déjà fini"
         }
       ]
     },
     {
       "turn": 46,
-      "type": "duo",
+      "type": "solo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas t’installer dans ce que tu vois"
-        },
-        {
-          "voice": "SOREL",
-          "text": "il n’y a jamais eu de point extérieur à ce dispositif"
+          "voice": "BLAKE",
+          "text": "le cadre impose une organisation qui précède toute expérience perceptive"
         }
       ]
     },
     {
       "turn": 47,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "SOREL",
-          "text": "la condition de vision implique une perte préalable de présence"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu es là... mais déjà pris dans ce qui t’échappe"
-        },
-        {
-          "voice": "LEI",
-          "text": "ce n’est pas toi qui manques... c’est la place que tu crois occuper"
-        }
-      ]
+      "type": "silence",
+      "entries": []
     },
     {
       "turn": 48,
-      "type": "silence",
-      "entries": []
+      "type": "duo",
+      "entries": [
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif fonctionne. c’est déjà beaucoup"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tout commence... sans commencer"
+        }
+      ]
     },
     {
       "turn": 49,
       "type": "duo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "le cercle existe... mais il ne se referme pas sur toi"
+          "voice": "BLAKE",
+          "text": "le dispositif introduit une dissymétrie entre vision et présence"
         },
         {
-          "voice": "SOREL",
-          "text": "le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+          "voice": "ANAYA",
+          "text": "ce qui manque ouvre un passage"
         }
       ]
     },
     {
       "turn": 50,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
           "voice": "SOREL",
-          "text": "ce qui apparaît ne peut être séparé de ce qui lui fait défaut"
+          "text": "l’appropriation est neutralisée par la structure du dispositif"
         },
         {
-          "voice": "ANAYA",
-          "text": "tu participes à ce qui te traverse"
-        },
-        {
-          "voice": "LEI",
-          "text": "ce que tu cherches ici a peut-être déjà changé de place"
+          "voice": "BLAKE",
+          "text": "l’image maintient sa cohérence en excluant toute inscription du sujet"
         }
       ]
     },
     {
       "turn": 51,
-      "type": "duo",
+      "type": "trio",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "ce dehors t’habite déjà"
+          "text": "la surface ne fixe rien... elle laisse passer"
         },
         {
-          "voice": "LEI",
-          "text": "la netteté serait un contresens ici..."
+          "voice": "SOREL",
+          "text": "la tension n’est pas un effet mais une condition"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "les paramètres perceptifs cessent d’être constants dans ce système"
         }
       ]
     },
     {
       "turn": 52,
-      "type": "trio",
+      "type": "solo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tu touches à ce qui t’échappe sans pouvoir le retenir"
-        },
-        {
-          "voice": "SOREL",
-          "text": "la proximité perceptive est une illusion produite"
-        },
-        {
-          "voice": "LEI",
-          "text": "le système te précède désormais"
+          "text": "ce qui t’accueille ne demande pas que tu sois visible"
         }
       ]
     },
     {
       "turn": 53,
-      "type": "duo",
+      "type": "solo",
       "entries": [
         {
-          "voice": "ANAYA",
-          "text": "tout reste... mais autrement"
-        },
-        {
-          "voice": "LEI",
-          "text": "le cadre agit... avant que tu n’y entres"
+          "voice": "SOREL",
+          "text": "la condition de vision implique une perte préalable de présence"
         }
       ]
     },
     {
       "turn": 54,
-      "type": "duo",
+      "type": "trio",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tu es séparé... sans être isolé"
+          "text": "ce que tu perds te relie autrement"
         },
         {
           "voice": "SOREL",
-          "text": "l’identification fonctionne comme une opération toujours incomplète"
+          "text": "la critique ne trouve plus de point d’appui"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "percevoir revient ici à traverser une organisation dont les limites restent invisibles"
         }
       ]
     },
     {
       "turn": 55,
-      "type": "trio",
+      "type": "duo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "ce qui t’accueille ne demande pas que tu sois visible"
+          "text": "les deux coexistent sans se résoudre"
         },
         {
-          "voice": "LEI",
-          "text": "tu peux te reconnaître... sans jamais t’y fixer"
-        },
-        {
-          "voice": "SOREL",
-          "text": "la coïncidence est annulée par le fonctionnement du dispositif"
+          "voice": "BLAKE",
+          "text": "l’image se maintient sans jamais intégrer celui qui la perçoit"
         }
       ]
     },
     {
       "turn": 56,
-      "type": "duo",
+      "type": "solo",
       "entries": [
         {
           "voice": "ANAYA",
-          "text": "tout continue... sans fin stable"
-        },
-        {
-          "voice": "SOREL",
-          "text": "nous avons perdu le fil, semble-t-il"
+          "text": "tu touches à ce qui t’échappe sans pouvoir le retenir"
         }
       ]
     },
     {
       "turn": 57,
-      "type": "solo",
+      "type": "duo",
       "entries": [
+        {
+          "voice": "SOREL",
+          "text": "il faudrait probablement recommencer... ou simplement recharger la page?"
+        },
         {
           "voice": "ANAYA",
           "text": "tu continues pourtant à être là"
@@ -822,11 +790,19 @@
     },
     {
       "turn": 59,
-      "type": "solo",
+      "type": "trio",
       "entries": [
         {
+          "voice": "BLAKE",
+          "text": "le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit"
+        },
+        {
+          "voice": "SOREL",
+          "text": "tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
+        },
+        {
           "voice": "ANAYA",
-          "text": "la surface relie sans jamais fixer"
+          "text": "tu es là... mais déjà pris dans ce qui t’échappe"
         }
       ]
     },
@@ -836,21 +812,29 @@
       "entries": [
         {
           "voice": "SOREL",
-          "text": "la présence est produite au prix de son propre effacement"
+          "text": "il n’y a jamais eu de point extérieur à ce dispositif"
         },
         {
-          "voice": "LEI",
-          "text": "le regard ne coïncide jamais avec ce qu’il voit"
+          "voice": "BLAKE",
+          "text": "l’absence du corps empêche toute validation du point de vue"
         }
       ]
     },
     {
       "turn": 61,
-      "type": "solo",
+      "type": "trio",
       "entries": [
         {
+          "voice": "SOREL",
+          "text": "la distinction ne disparaît pas ; elle cesse simplement de produire ses effets"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le système génère une image indépendante de toute validation subjective"
+        },
+        {
           "voice": "ANAYA",
-          "text": "ce qui apparaît ne demande rien et pourtant te traverse"
+          "text": "tu avances dans ce qui ne revient pas"
         }
       ]
     },
@@ -859,26 +843,30 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "le dispositif interdit le retour exact vers la position qui l’a produit"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu arrives dans quelque chose qui était déjà en train de devenir"
-        }
-      ]
-    },
-    {
-      "turn": 63,
-      "type": "duo",
-      "entries": [
-        {
           "voice": "ANAYA",
           "text": "nous y étions presque"
         },
         {
           "voice": "SOREL",
-          "text": "toute apparition suppose ici qu’une partie de sa propre condition reste hors champ"
+          "text": "l’identification fonctionne comme une opération toujours incomplète"
+        }
+      ]
+    },
+    {
+      "turn": 63,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "la stabilité apparente masque une transformation des conditions"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le point de vue agit sur l’image sans jamais pouvoir y prendre place"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tu participes à ce qui te traverse"
         }
       ]
     },
@@ -887,132 +875,35 @@
       "type": "trio",
       "entries": [
         {
-          "voice": "SOREL",
-          "text": "l’appropriation est neutralisée par la structure du dispositif"
-        },
-        {
           "voice": "ANAYA",
-          "text": "ce qui précède te porte sans se montrer"
+          "text": "tu arrives dans quelque chose qui était déjà en train de devenir"
         },
         {
-          "voice": "LEI",
-          "text": "tu ne peux pas t’installer dans ce que tu vois"
+          "voice": "BLAKE",
+          "text": "le système semble avoir oublié la question"
+        },
+        {
+          "voice": "SOREL",
+          "text": "toute apparition suppose ici qu’une partie de sa propre condition reste hors champ"
         }
       ]
     },
     {
       "turn": 65,
-      "type": "silence",
-      "entries": []
+      "type": "duo",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "le dispositif interdit le retour exact vers la position qui l’a produit"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’image persiste sans se référer à une origine subjective"
+        }
+      ]
     },
     {
       "turn": 66,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "ce qui manque ouvre un passage"
-        },
-        {
-          "voice": "SOREL",
-          "text": "le sujet n’est pas absent, il est rendu inopérant par le dispositif"
-        }
-      ]
-    },
-    {
-      "turn": 67,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "aucun point de départ ne t’est accessible"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu avances dans ce qui ne revient pas"
-        },
-        {
-          "voice": "SOREL",
-          "text": "l’origine est neutralisée par la logique du dispositif"
-        }
-      ]
-    },
-    {
-      "turn": 68,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "la position devient un passage que tu ne peux pas fixer"
-        },
-        {
-          "voice": "LEI",
-          "text": "la séparation reste... même quand tu t’en approches"
-        },
-        {
-          "voice": "SOREL",
-          "text": "la résolution est empêchée par la condition même du dispositif"
-        }
-      ]
-    },
-    {
-      "turn": 69,
-      "type": "solo",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "tu fais déjà partie de ce qui te dépasse"
-        }
-      ]
-    },
-    {
-      "turn": 70,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "le retour existe... mais ne revient pas"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu es là... mais déjà pris dans ce qui t’échappe"
-        }
-      ]
-    },
-    {
-      "turn": 71,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "ANAYA",
-          "text": "tu es présent... autrement que visible"
-        },
-        {
-          "voice": "LEI",
-          "text": "tu arrives... quand la position n’est déjà plus disponible"
-        }
-      ]
-    },
-    {
-      "turn": 72,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "SOREL",
-          "text": "la visibilité repose ici sur une exclusion constitutive du sujet"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu touches à ce qui t’échappe sans pouvoir le retenir"
-        },
-        {
-          "voice": "LEI",
-          "text": "le cadre a changé... sans que tu le voies"
-        }
-      ]
-    },
-    {
-      "turn": 73,
       "type": "solo",
       "entries": [
         {
@@ -1022,25 +913,147 @@
       ]
     },
     {
-      "turn": 74,
+      "turn": 67,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "la surface relie sans jamais fixer"
+        },
+        {
+          "voice": "SOREL",
+          "text": "le sujet n’est pas absent, il est rendu inopérant par le dispositif"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "la perception est contrainte par une organisation qui la dépasse"
+        }
+      ]
+    },
+    {
+      "turn": 68,
       "type": "silence",
       "entries": []
+    },
+    {
+      "turn": 69,
+      "type": "duo",
+      "entries": [
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif fonctionne. c’est déjà beaucoup"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "peut-être que c’était déjà fini"
+        }
+      ]
+    },
+    {
+      "turn": 70,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "la représentation suppose ici l’effacement de celui qui regarde"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "ce qui t’accueille ne demande pas que tu sois visible"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "tout est en place, sauf l’essentiel"
+        }
+      ]
+    },
+    {
+      "turn": 71,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "SOREL",
+          "text": "le flou n’est pas un défaut, c’est la condition même de ce qui apparaît"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tout commence... sans commencer"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’image dépend d’un point de vue qui ne peut pas s’y intégrer"
+        }
+      ]
+    },
+    {
+      "turn": 72,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "le cercle existe... mais il ne se referme pas sur toi"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le cadre impose une organisation qui précède toute expérience perceptive"
+        },
+        {
+          "voice": "SOREL",
+          "text": "la présence est produite au prix de son propre effacement"
+        }
+      ]
+    },
+    {
+      "turn": 73,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "tu habites cette distance"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel"
+        },
+        {
+          "voice": "SOREL",
+          "text": "la proximité perceptive est une illusion produite"
+        }
+      ]
+    },
+    {
+      "turn": 74,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "ce qui manque ouvre un passage"
+        },
+        {
+          "voice": "SOREL",
+          "text": "la transparence supposée est ici structurellement impossible"
+        },
+        {
+          "voice": "BLAKE",
+          "text": "l’image maintient sa cohérence en excluant toute inscription du sujet"
+        }
+      ]
     },
     {
       "turn": 75,
       "type": "trio",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "ce que tu vois se décide... avant ton regard"
+          "voice": "BLAKE",
+          "text": "le dispositif organise une séparation fonctionnelle entre perception et identification"
         },
         {
           "voice": "ANAYA",
-          "text": "le cercle existe... mais il ne se referme pas sur toi"
+          "text": "tu continues pourtant à être là"
         },
         {
           "voice": "SOREL",
-          "text": "la condition de vision implique une perte préalable de présence"
+          "text": "il faudrait probablement recommencer... ou simplement recharger la page?"
         }
       ]
     },
@@ -1049,63 +1062,17 @@
       "type": "duo",
       "entries": [
         {
-          "voice": "LEI",
-          "text": "tu arrives après que quelque chose a déjà commencé à se décider"
+          "voice": "ANAYA",
+          "text": "tu fais déjà partie de ce qui te dépasse"
         },
         {
-          "voice": "ANAYA",
-          "text": "ce que tu perds te relie autrement"
+          "voice": "SOREL",
+          "text": "l’appropriation est neutralisée par la structure du dispositif"
         }
       ]
     },
     {
       "turn": 77,
-      "type": "trio",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "le cadre agit... avant que tu n’y entres"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "peut-être que c’était déjà fini"
-        },
-        {
-          "voice": "SOREL",
-          "text": "la critique ne trouve plus de point d’appui"
-        }
-      ]
-    },
-    {
-      "turn": 78,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "SOREL",
-          "text": "tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu continues pourtant à être là"
-        }
-      ]
-    },
-    {
-      "turn": 79,
-      "type": "duo",
-      "entries": [
-        {
-          "voice": "LEI",
-          "text": "le regard ne coïncide jamais avec ce qu’il voit"
-        },
-        {
-          "voice": "ANAYA",
-          "text": "tu es séparé... sans être isolé"
-        }
-      ]
-    },
-    {
-      "turn": 80,
       "type": "duo",
       "entries": [
         {
@@ -1114,9 +1081,42 @@
         },
         {
           "voice": "SOREL",
-          "text": "l’expérience dépend d’une extériorité irréductible"
+          "text": "la distinction ne disparaît pas ; elle cesse simplement de produire ses effets"
         }
       ]
+    },
+    {
+      "turn": 78,
+      "type": "solo",
+      "entries": [
+        {
+          "voice": "ANAYA",
+          "text": "la position devient un passage que tu ne peux pas fixer"
+        }
+      ]
+    },
+    {
+      "turn": 79,
+      "type": "trio",
+      "entries": [
+        {
+          "voice": "BLAKE",
+          "text": "le fond diffus empêche toute stabilisation réflexive de l’image"
+        },
+        {
+          "voice": "SOREL",
+          "text": "l’identification fonctionne comme une opération toujours incomplète"
+        },
+        {
+          "voice": "ANAYA",
+          "text": "tu touches à ce qui t’échappe sans pouvoir le retenir"
+        }
+      ]
+    },
+    {
+      "turn": 80,
+      "type": "silence",
+      "entries": []
     }
   ],
   "stats": {
@@ -1125,11 +1125,11 @@
     "active_utterances": 160,
     "voices": {
       "ANAYA": 53,
-      "LEI": 53,
-      "SOREL": 54
+      "BLAKE": 54,
+      "SOREL": 53
     },
     "absent_voices": [
-      "BLAKE"
+      "LEI"
     ]
   }
 }
