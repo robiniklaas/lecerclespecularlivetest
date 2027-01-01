@@ -1,0 +1,456 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20270101000
+Voix présentes : SOREL, ANAYA
+Voix silencieuses pour toute la séquence : BLAKE, LEI
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 24
+  duo: 48
+  trio: 0
+  quatre_voix: 0
+
+Positions des silences : [4, 9, 29, 43, 55, 61, 67, 73]
+Prises de parole actives : 120
+Répétitions exactes dans les 24 dernières phrases actives : 0
+Apparitions par voix : {'SOREL': 60, 'ANAYA': 60}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 62, 'déplacement': 1, 'écho': 1, 'contrepoint': 36, 'interruption': 17, 'contestation': 1, 'prolongement': 1}
+Collisions locales détectées : 47
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 01 — SOREL : le dispositif interdit le retour exact vers la position qui l’a produit
+                 → ANAYA : tu participes à ce qui te traverse
+    recouvrement=0.0 ; registres=spatial, technique / affectif
+  tour 03 — ANAYA : tu continues pourtant à être là
+                 → SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 05 — ANAYA : les deux coexistent sans se résoudre
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=indéterminé / rupture
+  tour 06 — ANAYA : tu es séparé... sans être isolé
+                 → SOREL : la coïncidence est annulée par le fonctionnement du dispositif
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 07 — ANAYA : tu es en mouvement dans ce qui te définit
+                 → SOREL : le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+    recouvrement=0.0 ; registres=affectif / perceptif, philosophique
+  tour 10 — SOREL : la critique ne trouve plus de point d’appui
+                 → ANAYA : peut-être que c’était déjà fini
+    recouvrement=0.0 ; registres=spatial / affectif, rupture
+  tour 13 — SOREL : il n'y a pas de monde comme totalité
+                 → ANAYA : ce qui semble proche est déjà ailleurs
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 14 — ANAYA : ce qui t’accueille ne demande pas que tu sois visible
+                 → SOREL : la proximité perceptive est une illusion produite
+    recouvrement=0.0 ; registres=affectif, perceptif / indéterminé
+  tour 16 — SOREL : toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+                 → ANAYA : tu avances dans ce qui ne revient pas
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+  tour 17 — ANAYA : la position devient un passage que tu ne peux pas fixer
+                 → SOREL : la condition de vision implique une perte préalable de présence
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 18 — ANAYA : ce dehors t’habite déjà
+                 → SOREL : le dispositif annule les distinctions qu’il semblait produire
+    recouvrement=0.0 ; registres=spatial / philosophique, technique
+  tour 19 — SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+                 → ANAYA : ce qui apparaît t’inclut... sans jamais te contenir
+    recouvrement=0.0 ; registres=perceptif, philosophique / indéterminé
+  tour 20 — SOREL : le sujet n’est pas absent, il est rendu inopérant par le dispositif
+                 → ANAYA : tu passes... sans pouvoir retenir
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif
+  tour 21 — SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+                 → ANAYA : ce que tu perds te relie autrement
+    recouvrement=0.0 ; registres=rupture, technique / affectif
+  tour 22 — SOREL : l’identification fonctionne comme une opération toujours incomplète
+                 → ANAYA : la surface relie sans jamais fixer
+    recouvrement=0.0 ; registres=technique / spatial
+  tour 23 — SOREL : la présence est produite au prix de son propre effacement
+                 → ANAYA : nous y étions presque
+    recouvrement=0.0 ; registres=philosophique / affectif, rupture
+  tour 24 — ANAYA : tout reste... mais autrement
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 26 — ANAYA : tout continue... sans fin stable
+                 → SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+    recouvrement=0.0 ; registres=indéterminé / perceptif, philosophique
+  tour 27 — ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+                 → SOREL : la circularité du regard est ici rendue structurellement impossible
+    recouvrement=0.0 ; registres=affectif / perceptif
+  tour 28 — ANAYA : tu es là... mais déjà pris dans ce qui t’échappe
+                 → SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+    recouvrement=0.0 ; registres=affectif / spatial, technique
+  tour 30 — ANAYA : tu es présent... autrement que visible
+                 → SOREL : l’origine est neutralisée par la logique du dispositif
+    recouvrement=0.0 ; registres=perceptif / philosophique, technique
+  tour 31 — ANAYA : tout commence... sans commencer
+                 → SOREL : la représentation suppose ici l’effacement de celui qui regarde
+    recouvrement=0.0 ; registres=indéterminé / perceptif
+  tour 32 — ANAYA : tu participes à ce qui te traverse
+                 → SOREL : la résolution est empêchée par la condition même du dispositif
+    recouvrement=0.0 ; registres=affectif / philosophique, technique
+  tour 33 — ANAYA : tu arrives dans quelque chose qui était déjà en train de devenir
+                 → SOREL : la tension n’est pas un effet mais une condition
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 38 — SOREL : la critique ne trouve plus de point d’appui
+                 → ANAYA : peut-être que c’était déjà fini
+    recouvrement=0.0 ; registres=spatial / affectif, rupture
+  tour 39 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → ANAYA : ce qui apparaît t’inclut... sans jamais te contenir
+    recouvrement=0.0 ; registres=philosophique, technique / indéterminé
+  tour 40 — SOREL : la condition de vision implique une perte préalable de présence
+                 → ANAYA : tu habites cette distance
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 41 — SOREL : l’appropriation est neutralisée par la structure du dispositif
+                 → ANAYA : ce qui manque ouvre un passage
+    recouvrement=0.0 ; registres=technique / spatial
+  tour 45 — ANAYA : ce qui précède te porte sans se montrer
+                 → SOREL : l’expérience dépend d’une extériorité irréductible
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 46 — ANAYA : la surface relie sans jamais fixer
+                 → SOREL : la forme excède toujours ce qu’elle prétend être
+    recouvrement=0.0 ; registres=spatial / indéterminé
+  tour 48 — SOREL : la présence est produite au prix de son propre effacement
+                 → ANAYA : ce que tu perds te relie autrement
+    recouvrement=0.0 ; registres=philosophique / affectif
+  tour 49 — SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+                 → ANAYA : tu es séparé... sans être isolé
+    recouvrement=0.0 ; registres=philosophique / indéterminé
+  tour 50 — ANAYA : tu touches à ce qui t’échappe sans pouvoir le retenir
+                 → SOREL : le sujet n’est pas absent, il est rendu inopérant par le dispositif
+    recouvrement=0.0 ; registres=perceptif / philosophique, technique
+  tour 52 — SOREL : le dispositif interdit le retour exact vers la position qui l’a produit
+                 → ANAYA : tu es présent... autrement que visible
+    recouvrement=0.0 ; registres=spatial, technique / perceptif
+  tour 56 — ANAYA : tu continues pourtant à être là
+                 → SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+    recouvrement=0.0 ; registres=indéterminé / spatial, technique
+  tour 59 — SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+                 → ANAYA : la distance ne sépare pas... elle transforme
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 60 — ANAYA : tu passes... sans pouvoir retenir
+                 → SOREL : l’origine est neutralisée par la logique du dispositif
+    recouvrement=0.0 ; registres=perceptif / philosophique, technique
+  tour 62 — ANAYA : tu fais déjà partie de ce qui te dépasse
+                 → SOREL : il n'y a pas de monde comme totalité
+    recouvrement=0.0 ; registres=indéterminé / philosophique
+  tour 63 — ANAYA : le cercle existe... mais il ne se referme pas sur toi
+                 → SOREL : le dispositif annule les distinctions qu’il semblait produire
+    recouvrement=0.0 ; registres=indéterminé / philosophique, technique
+  tour 64 — SOREL : la critique ne trouve plus de point d’appui
+                 → ANAYA : nous y étions presque
+    recouvrement=0.0 ; registres=spatial / affectif, rupture
+  tour 65 — SOREL : nous avons perdu le fil, semble-t-il
+                 → ANAYA : ce qui manque ouvre un passage
+    recouvrement=0.0 ; registres=rupture / spatial
+  tour 66 — SOREL : l’appropriation est neutralisée par la structure du dispositif
+                 → ANAYA : peut-être que c’était déjà fini
+    recouvrement=0.0 ; registres=technique / affectif, rupture
+  tour 69 — SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+                 → ANAYA : tu es là, mais déjà déplacé dans ce qui apparaît
+    recouvrement=0.0 ; registres=perceptif, philosophique / affectif
+  tour 71 — SOREL : la présence est produite au prix de son propre effacement
+                 → ANAYA : tu habites cette distance
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 72 — SOREL : ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+                 → ANAYA : la surface relie sans jamais fixer
+    recouvrement=0.0 ; registres=indéterminé / spatial
+  tour 74 — ANAYA : ce qui apparaît ne demande rien et pourtant te traverse
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=affectif / philosophique
+  tour 77 — SOREL : l’identification fonctionne comme une opération toujours incomplète
+                 → ANAYA : tu arrives dans quelque chose qui était déjà en train de devenir
+    recouvrement=0.0 ; registres=technique / indéterminé
+
+SÉQUENCE
+
+TOUR 01 [duo]
+  SOREL <ouverture>: le dispositif interdit le retour exact vers la position qui l’a produit
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+
+TOUR 02 [duo]
+  ANAYA <déplacement>: la distance ne sépare pas... elle transforme
+  SOREL <écho>: l’expérience dépend d’une extériorité irréductible
+
+TOUR 03 [duo]
+  ANAYA <bifurcation>: tu continues pourtant à être là
+  SOREL <contrepoint>: la visibilité repose ici sur une exclusion constitutive du sujet
+
+TOUR 04 [silence]
+  —: [silence]
+
+TOUR 05 [duo]
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 06 [duo]
+  ANAYA <bifurcation>: tu es séparé... sans être isolé
+  SOREL <contrepoint>: la coïncidence est annulée par le fonctionnement du dispositif
+
+TOUR 07 [duo]
+  ANAYA <bifurcation>: tu es en mouvement dans ce qui te définit
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 08 [solo]
+  SOREL <bifurcation>: la tension n’est pas un effet mais une condition
+
+TOUR 09 [silence]
+  —: [silence]
+
+TOUR 10 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  ANAYA <interruption>: peut-être que c’était déjà fini
+
+TOUR 11 [solo]
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+
+TOUR 12 [solo]
+  ANAYA <bifurcation>: tu habites cette distance
+
+TOUR 13 [duo]
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+  ANAYA <bifurcation>: ce qui semble proche est déjà ailleurs
+
+TOUR 14 [duo]
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+  SOREL <contrepoint>: la proximité perceptive est une illusion produite
+
+TOUR 15 [solo]
+  ANAYA <bifurcation>: tu es là, mais déjà déplacé dans ce qui apparaît
+
+TOUR 16 [duo]
+  SOREL <bifurcation>: toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+  ANAYA <bifurcation>: tu avances dans ce qui ne revient pas
+
+TOUR 17 [duo]
+  ANAYA <bifurcation>: la position devient un passage que tu ne peux pas fixer
+  SOREL <contrepoint>: la condition de vision implique une perte préalable de présence
+
+TOUR 18 [duo]
+  ANAYA <bifurcation>: ce dehors t’habite déjà
+  SOREL <contrepoint>: le dispositif annule les distinctions qu’il semblait produire
+
+TOUR 19 [duo]
+  SOREL <bifurcation>: la présence visible suppose la suppression de ce qui devrait la garantir
+  ANAYA <bifurcation>: ce qui apparaît t’inclut... sans jamais te contenir
+
+TOUR 20 [duo]
+  SOREL <contrepoint>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+  ANAYA <bifurcation>: tu passes... sans pouvoir retenir
+
+TOUR 21 [duo]
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+  ANAYA <bifurcation>: ce que tu perds te relie autrement
+
+TOUR 22 [duo]
+  SOREL <contrepoint>: l’identification fonctionne comme une opération toujours incomplète
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+
+TOUR 23 [duo]
+  SOREL <contrepoint>: la présence est produite au prix de son propre effacement
+  ANAYA <interruption>: nous y étions presque
+
+TOUR 24 [duo]
+  ANAYA <interruption>: tout reste... mais autrement
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 25 [solo]
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+
+TOUR 26 [duo]
+  ANAYA <bifurcation>: tout continue... sans fin stable
+  SOREL <contrepoint>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+
+TOUR 27 [duo]
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+  SOREL <contrepoint>: la circularité du regard est ici rendue structurellement impossible
+
+TOUR 28 [duo]
+  ANAYA <bifurcation>: tu es là... mais déjà pris dans ce qui t’échappe
+  SOREL <contrepoint>: il n’y a jamais eu de point extérieur à ce dispositif
+
+TOUR 29 [silence]
+  —: [silence]
+
+TOUR 30 [duo]
+  ANAYA <bifurcation>: tu es présent... autrement que visible
+  SOREL <contrepoint>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 31 [duo]
+  ANAYA <bifurcation>: tout commence... sans commencer
+  SOREL <contrepoint>: la représentation suppose ici l’effacement de celui qui regarde
+
+TOUR 32 [duo]
+  ANAYA <bifurcation>: tu participes à ce qui te traverse
+  SOREL <contrepoint>: la résolution est empêchée par la condition même du dispositif
+
+TOUR 33 [duo]
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+  SOREL <contrepoint>: la tension n’est pas un effet mais une condition
+
+TOUR 34 [solo]
+  SOREL <bifurcation>: la visibilité repose ici sur une exclusion constitutive du sujet
+
+TOUR 35 [solo]
+  ANAYA <bifurcation>: tu fais déjà partie de ce qui te dépasse
+
+TOUR 36 [solo]
+  SOREL <contrepoint>: la coïncidence est annulée par le fonctionnement du dispositif
+
+TOUR 37 [solo]
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+
+TOUR 38 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  ANAYA <interruption>: peut-être que c’était déjà fini
+
+TOUR 39 [duo]
+  SOREL <bifurcation>: le dispositif annule les distinctions qu’il semblait produire
+  ANAYA <bifurcation>: ce qui apparaît t’inclut... sans jamais te contenir
+
+TOUR 40 [duo]
+  SOREL <contrepoint>: la condition de vision implique une perte préalable de présence
+  ANAYA <bifurcation>: tu habites cette distance
+
+TOUR 41 [duo]
+  SOREL <contrepoint>: l’appropriation est neutralisée par la structure du dispositif
+  ANAYA <bifurcation>: ce qui manque ouvre un passage
+
+TOUR 42 [solo]
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 43 [silence]
+  —: [silence]
+
+TOUR 44 [solo]
+  SOREL <contestation>: la transparence supposée est ici structurellement impossible
+
+TOUR 45 [duo]
+  ANAYA <bifurcation>: ce qui précède te porte sans se montrer
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+
+TOUR 46 [duo]
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+  SOREL <bifurcation>: la forme excède toujours ce qu’elle prétend être
+
+TOUR 47 [solo]
+  ANAYA <bifurcation>: tu avances dans ce qui ne revient pas
+
+TOUR 48 [duo]
+  SOREL <contrepoint>: la présence est produite au prix de son propre effacement
+  ANAYA <bifurcation>: ce que tu perds te relie autrement
+
+TOUR 49 [duo]
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+  ANAYA <bifurcation>: tu es séparé... sans être isolé
+
+TOUR 50 [duo]
+  ANAYA <bifurcation>: tu touches à ce qui t’échappe sans pouvoir le retenir
+  SOREL <contrepoint>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+
+TOUR 51 [solo]
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+
+TOUR 52 [duo]
+  SOREL <bifurcation>: le dispositif interdit le retour exact vers la position qui l’a produit
+  ANAYA <bifurcation>: tu es présent... autrement que visible
+
+TOUR 53 [solo]
+  ANAYA <prolongement>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 54 [solo]
+  SOREL <contrepoint>: la circularité du regard est ici rendue structurellement impossible
+
+TOUR 55 [silence]
+  —: [silence]
+
+TOUR 56 [duo]
+  ANAYA <bifurcation>: tu continues pourtant à être là
+  SOREL <contrepoint>: il n’y a jamais eu de point extérieur à ce dispositif
+
+TOUR 57 [solo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+
+TOUR 58 [solo]
+  ANAYA <bifurcation>: ce qui semble proche est déjà ailleurs
+
+TOUR 59 [duo]
+  SOREL <contrepoint>: la présence visible suppose la suppression de ce qui devrait la garantir
+  ANAYA <bifurcation>: la distance ne sépare pas... elle transforme
+
+TOUR 60 [duo]
+  ANAYA <bifurcation>: tu passes... sans pouvoir retenir
+  SOREL <contrepoint>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 61 [silence]
+  —: [silence]
+
+TOUR 62 [duo]
+  ANAYA <bifurcation>: tu fais déjà partie de ce qui te dépasse
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 63 [duo]
+  ANAYA <bifurcation>: le cercle existe... mais il ne se referme pas sur toi
+  SOREL <contrepoint>: le dispositif annule les distinctions qu’il semblait produire
+
+TOUR 64 [duo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+  ANAYA <interruption>: nous y étions presque
+
+TOUR 65 [duo]
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+  ANAYA <bifurcation>: ce qui manque ouvre un passage
+
+TOUR 66 [duo]
+  SOREL <contrepoint>: l’appropriation est neutralisée par la structure du dispositif
+  ANAYA <interruption>: peut-être que c’était déjà fini
+
+TOUR 67 [silence]
+  —: [silence]
+
+TOUR 68 [solo]
+  ANAYA <interruption>: les deux coexistent sans se résoudre
+
+TOUR 69 [duo]
+  SOREL <contrepoint>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  ANAYA <bifurcation>: tu es là, mais déjà déplacé dans ce qui apparaît
+
+TOUR 70 [solo]
+  ANAYA <bifurcation>: la surface ne fixe rien... elle laisse passer
+
+TOUR 71 [duo]
+  SOREL <contrepoint>: la présence est produite au prix de son propre effacement
+  ANAYA <bifurcation>: tu habites cette distance
+
+TOUR 72 [duo]
+  SOREL <bifurcation>: ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+  ANAYA <bifurcation>: la surface relie sans jamais fixer
+
+TOUR 73 [silence]
+  —: [silence]
+
+TOUR 74 [duo]
+  ANAYA <bifurcation>: ce qui apparaît ne demande rien et pourtant te traverse
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 75 [solo]
+  SOREL <bifurcation>: la structure précède ce que tu crois vivre immédiatement
+
+TOUR 76 [solo]
+  SOREL <contrepoint>: la proximité perceptive est une illusion produite
+
+TOUR 77 [duo]
+  SOREL <bifurcation>: l’identification fonctionne comme une opération toujours incomplète
+  ANAYA <bifurcation>: tu arrives dans quelque chose qui était déjà en train de devenir
+
+TOUR 78 [solo]
+  SOREL <contrepoint>: la transparence supposée est ici structurellement impossible
+
+TOUR 79 [solo]
+  ANAYA <bifurcation>: ce qui t’accueille ne demande pas que tu sois visible
+
+TOUR 80 [solo]
+  SOREL <contrepoint>: il n’y a jamais eu de point extérieur à ce dispositif
