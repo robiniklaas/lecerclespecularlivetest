@@ -1,0 +1,429 @@
+CERCLE SPECULAR — PROTOTYPE V4.11 EXPÉRIMENTALE
+Mode : forte
+Principe : sélection locale de collisions entre phrases d’un même tour, selon le recouvrement conceptuel et les registres lexicaux détectés.
+Les étiquettes de registre sont heuristiques ; une collision lexicale ne garantit pas un événement de sens.
+Graine aléatoire : 20270102000
+Voix présentes : BLAKE, SOREL
+Voix silencieuses pour toute la séquence : ANAYA, LEI
+Source : generate_rss.py (lecture seule)
+Corpus source et feed.xml non modifiés.
+
+RÉPARTITION DES 80 TOURS
+  silence: 8
+  solo: 24
+  duo: 48
+  trio: 0
+  quatre_voix: 0
+
+Positions des silences : [9, 15, 24, 32, 44, 52, 67, 77]
+Prises de parole actives : 120
+Répétitions exactes dans les 24 dernières phrases actives : 1
+Apparitions par voix : {'BLAKE': 60, 'SOREL': 60}
+Voix répétées dans un même tour : aucune
+Étiquettes relationnelles heuristiques : {'ouverture': 1, 'bifurcation': 48, 'interruption': 19, 'contrepoint': 30, 'prolongement': 16, 'contestation': 5, 'écho': 1}
+Collisions locales détectées : 38
+Paires détectées (faible recouvrement conceptuel + registres distincts) :
+  tour 02 — SOREL : ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+                 → BLAKE : le système semble avoir oublié la question
+    recouvrement=0.0 ; registres=indéterminé / perceptif, rupture, technique
+  tour 03 — BLAKE : le fond diffus empêche toute stabilisation réflexive de l’image
+                 → SOREL : il n'y a pas de monde comme totalité
+    recouvrement=0.0 ; registres=perceptif / philosophique
+  tour 04 — BLAKE : le cadre impose une organisation qui précède toute expérience perceptive
+                 → SOREL : la tension n’est pas un effet mais une condition
+    recouvrement=0.0 ; registres=spatial / philosophique
+  tour 05 — BLAKE : percevoir revient ici à traverser une organisation dont les limites restent invisibles
+                 → SOREL : il n’y a jamais eu de point extérieur à ce dispositif
+    recouvrement=0.167 ; registres=perceptif / spatial, technique
+  tour 06 — BLAKE : le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=perceptif, spatial, technique / philosophique
+  tour 07 — SOREL : la stabilité apparente masque une transformation des conditions
+                 → BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+    recouvrement=0.0 ; registres=philosophique / perceptif
+  tour 08 — SOREL : la présence visible suppose la suppression de ce qui devrait la garantir
+                 → BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial
+  tour 10 — SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+                 → BLAKE : le dispositif organise une séparation fonctionnelle entre perception et identification
+    recouvrement=0.0 ; registres=perceptif, philosophique / technique
+  tour 11 — BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+                 → SOREL : la représentation suppose ici l’effacement de celui qui regarde
+    recouvrement=0.0 ; registres=technique / perceptif
+  tour 13 — SOREL : l’appropriation est neutralisée par la structure du dispositif
+                 → BLAKE : l’image persiste sans se référer à une origine subjective
+    recouvrement=0.0 ; registres=technique / perceptif, philosophique
+  tour 14 — SOREL : la transparence supposée est ici structurellement impossible
+                 → BLAKE : l’absence du corps empêche toute validation du point de vue
+    recouvrement=0.0 ; registres=indéterminé / philosophique, spatial, technique
+  tour 16 — SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+                 → BLAKE : tout est en place, sauf l’essentiel
+    recouvrement=0.0 ; registres=rupture, technique / spatial
+  tour 17 — SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+                 → BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+    recouvrement=0.0 ; registres=philosophique / technique
+  tour 22 — BLAKE : le point de vue agit sur l’image sans jamais pouvoir y prendre place
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=perceptif, spatial / rupture
+  tour 26 — SOREL : la résolution est empêchée par la condition même du dispositif
+                 → BLAKE : l’image ne permet aucune appropriation du point de vue
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif, spatial
+  tour 33 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → BLAKE : l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif, spatial
+  tour 35 — BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+                 → SOREL : ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+    recouvrement=0.0 ; registres=technique / indéterminé
+  tour 38 — BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+                 → SOREL : l’origine est neutralisée par la logique du dispositif
+    recouvrement=0.0 ; registres=spatial / philosophique, technique
+  tour 41 — BLAKE : l’image se maintient sans jamais intégrer celui qui la perçoit
+                 → SOREL : la tension n’est pas un effet mais une condition
+    recouvrement=0.0 ; registres=perceptif / philosophique
+  tour 42 — BLAKE : le système fonctionne sans produire de retour exploitable sur l’observateur
+                 → SOREL : la présence est produite au prix de son propre effacement
+    recouvrement=0.0 ; registres=technique / philosophique
+  tour 45 — BLAKE : le système rend toute identification instable sans la supprimer
+                 → SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+    recouvrement=0.0 ; registres=technique / philosophique
+  tour 46 — SOREL : il n'y a pas de monde comme totalité
+                 → BLAKE : le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+    recouvrement=0.0 ; registres=philosophique / perceptif, spatial, technique
+  tour 47 — BLAKE : le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=perceptif, philosophique, technique / rupture
+  tour 48 — BLAKE : tout est en place, sauf l’essentiel
+                 → SOREL : il faudrait probablement recommencer... ou simplement recharger la page?
+    recouvrement=0.0 ; registres=spatial / rupture, technique
+  tour 49 — BLAKE : l’image persiste sans se référer à une origine subjective
+                 → SOREL : le dispositif interdit le retour exact vers la position qui l’a produit
+    recouvrement=0.0 ; registres=perceptif, philosophique / spatial, technique
+  tour 50 — BLAKE : les paramètres perceptifs cessent d’être constants dans ce système
+                 → SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+    recouvrement=0.0 ; registres=technique / philosophique
+  tour 54 — BLAKE : l’absence du corps empêche toute validation du point de vue
+                 → SOREL : la proximité perceptive est une illusion produite
+    recouvrement=0.0 ; registres=philosophique, spatial, technique / indéterminé
+  tour 55 — SOREL : le dispositif annule les distinctions qu’il semblait produire
+                 → BLAKE : le fond diffus empêche toute stabilisation réflexive de l’image
+    recouvrement=0.0 ; registres=philosophique, technique / perceptif
+  tour 56 — BLAKE : le système semble avoir oublié la question
+                 → SOREL : la forme excède toujours ce qu’elle prétend être
+    recouvrement=0.0 ; registres=perceptif, rupture, technique / indéterminé
+  tour 58 — SOREL : tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+                 → BLAKE : le dispositif organise une séparation fonctionnelle entre perception et identification
+    recouvrement=0.0 ; registres=perceptif, philosophique / technique
+  tour 59 — SOREL : l’identification fonctionne comme une opération toujours incomplète
+                 → BLAKE : le point de vue agit sur l’image sans jamais pouvoir y prendre place
+    recouvrement=0.0 ; registres=technique / perceptif, spatial
+  tour 60 — SOREL : le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+                 → BLAKE : le dispositif fonctionne. c’est déjà beaucoup
+    recouvrement=0.0 ; registres=perceptif, philosophique / technique
+  tour 65 — SOREL : la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+                 → BLAKE : aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+    recouvrement=0.0 ; registres=philosophique / spatial
+  tour 69 — BLAKE : le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+                 → SOREL : la représentation suppose ici l’effacement de celui qui regarde
+    recouvrement=0.0 ; registres=technique / perceptif
+  tour 70 — BLAKE : le dispositif stabilise une absence comme condition de visibilité
+                 → SOREL : nous avons perdu le fil, semble-t-il
+    recouvrement=0.0 ; registres=philosophique, technique / rupture
+  tour 71 — BLAKE : le système empêche toute correspondance directe entre regard et image
+                 → SOREL : la critique ne trouve plus de point d’appui
+    recouvrement=0.0 ; registres=perceptif, technique / spatial
+  tour 75 — SOREL : l’appropriation est neutralisée par la structure du dispositif
+                 → BLAKE : l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+    recouvrement=0.0 ; registres=technique / perceptif, spatial
+  tour 80 — BLAKE : l’image fonctionne sans jamais se stabiliser dans une forme définitive
+                 → SOREL : la visibilité repose ici sur une exclusion constitutive du sujet
+    recouvrement=0.0 ; registres=affectif, perceptif, technique / philosophique
+
+SÉQUENCE
+
+TOUR 01 [solo]
+  BLAKE <ouverture>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 02 [duo]
+  SOREL <bifurcation>: ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 03 [duo]
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+
+TOUR 04 [duo]
+  BLAKE <bifurcation>: le cadre impose une organisation qui précède toute expérience perceptive
+  SOREL <contrepoint>: la tension n’est pas un effet mais une condition
+
+TOUR 05 [duo]
+  BLAKE <bifurcation>: percevoir revient ici à traverser une organisation dont les limites restent invisibles
+  SOREL <contrepoint>: il n’y a jamais eu de point extérieur à ce dispositif
+
+TOUR 06 [duo]
+  BLAKE <prolongement>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 07 [duo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+  BLAKE <bifurcation>: l’image se maintient sans jamais intégrer celui qui la perçoit
+
+TOUR 08 [duo]
+  SOREL <contrepoint>: la présence visible suppose la suppression de ce qui devrait la garantir
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 09 [silence]
+  —: [silence]
+
+TOUR 10 [duo]
+  SOREL <contrepoint>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  BLAKE <bifurcation>: le dispositif organise une séparation fonctionnelle entre perception et identification
+
+TOUR 11 [duo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+  SOREL <bifurcation>: la représentation suppose ici l’effacement de celui qui regarde
+
+TOUR 12 [duo]
+  SOREL <bifurcation>: l’identification fonctionne comme une opération toujours incomplète
+  BLAKE <prolongement>: la structure empêche toute coïncidence entre regard et représentation
+
+TOUR 13 [duo]
+  SOREL <contrepoint>: l’appropriation est neutralisée par la structure du dispositif
+  BLAKE <bifurcation>: l’image persiste sans se référer à une origine subjective
+
+TOUR 14 [duo]
+  SOREL <contestation>: la transparence supposée est ici structurellement impossible
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+
+TOUR 15 [silence]
+  —: [silence]
+
+TOUR 16 [duo]
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+
+TOUR 17 [duo]
+  SOREL <bifurcation>: la visibilité repose ici sur une exclusion constitutive du sujet
+  BLAKE <bifurcation>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+
+TOUR 18 [solo]
+  SOREL <contestation>: la proximité perceptive est une illusion produite
+
+TOUR 19 [duo]
+  BLAKE <bifurcation>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+
+TOUR 20 [solo]
+  BLAKE <bifurcation>: le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+
+TOUR 21 [duo]
+  BLAKE <prolongement>: le dispositif stabilise une absence comme condition de visibilité
+  SOREL <contrepoint>: le dispositif interdit le retour exact vers la position qui l’a produit
+
+TOUR 22 [duo]
+  BLAKE <prolongement>: le point de vue agit sur l’image sans jamais pouvoir y prendre place
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 23 [solo]
+  BLAKE <bifurcation>: la perception est contrainte par une organisation qui la dépasse
+
+TOUR 24 [silence]
+  —: [silence]
+
+TOUR 25 [solo]
+  BLAKE <prolongement>: l’image fonctionne sans jamais se stabiliser dans une forme définitive
+
+TOUR 26 [duo]
+  SOREL <contestation>: la résolution est empêchée par la condition même du dispositif
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+
+TOUR 27 [solo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 28 [solo]
+  BLAKE <prolongement>: le cadre impose une organisation qui précède toute expérience perceptive
+
+TOUR 29 [solo]
+  SOREL <contrepoint>: la condition de vision implique une perte préalable de présence
+
+TOUR 30 [solo]
+  SOREL <bifurcation>: toute apparition suppose ici qu’une partie de sa propre condition reste hors champ
+
+TOUR 31 [duo]
+  SOREL <contrepoint>: la circularité du regard est ici rendue structurellement impossible
+  BLAKE <bifurcation>: l’image maintient sa cohérence en excluant toute inscription du sujet
+
+TOUR 32 [silence]
+  —: [silence]
+
+TOUR 33 [duo]
+  SOREL <contrepoint>: le dispositif annule les distinctions qu’il semblait produire
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+
+TOUR 34 [duo]
+  SOREL <contrepoint>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+  BLAKE <prolongement>: le système empêche toute correspondance directe entre regard et image
+
+TOUR 35 [duo]
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+  SOREL <bifurcation>: ce qui apparaît ne peut être séparé de ce qui lui fait défaut
+
+TOUR 36 [duo]
+  SOREL <contrepoint>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  BLAKE <bifurcation>: le dispositif maintient une tension constante entre présence et absence
+
+TOUR 37 [solo]
+  SOREL <contrepoint>: la coïncidence est annulée par le fonctionnement du dispositif
+
+TOUR 38 [duo]
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+  SOREL <contrepoint>: l’origine est neutralisée par la logique du dispositif
+
+TOUR 39 [solo]
+  SOREL <bifurcation>: l’expérience dépend d’une extériorité irréductible
+
+TOUR 40 [solo]
+  BLAKE <bifurcation>: la structure empêche toute coïncidence entre regard et représentation
+
+TOUR 41 [duo]
+  BLAKE <prolongement>: l’image se maintient sans jamais intégrer celui qui la perçoit
+  SOREL <contrepoint>: la tension n’est pas un effet mais une condition
+
+TOUR 42 [duo]
+  BLAKE <bifurcation>: le système fonctionne sans produire de retour exploitable sur l’observateur
+  SOREL <contrepoint>: la présence est produite au prix de son propre effacement
+
+TOUR 43 [solo]
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+
+TOUR 44 [silence]
+  —: [silence]
+
+TOUR 45 [duo]
+  BLAKE <bifurcation>: le système rend toute identification instable sans la supprimer
+  SOREL <contrepoint>: la visibilité repose ici sur une exclusion constitutive du sujet
+
+TOUR 46 [duo]
+  SOREL <interruption>: il n'y a pas de monde comme totalité
+  BLAKE <bifurcation>: le dispositif ne permet aucune position depuis laquelle l’image pourrait être saisie comme objet
+
+TOUR 47 [duo]
+  BLAKE <bifurcation>: le regard devient ici une fonction du dispositif plutôt qu’une propriété du sujet
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 48 [duo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+  SOREL <interruption>: il faudrait probablement recommencer... ou simplement recharger la page?
+
+TOUR 49 [duo]
+  BLAKE <bifurcation>: l’image persiste sans se référer à une origine subjective
+  SOREL <contrepoint>: le dispositif interdit le retour exact vers la position qui l’a produit
+
+TOUR 50 [duo]
+  BLAKE <prolongement>: les paramètres perceptifs cessent d’être constants dans ce système
+  SOREL <contrepoint>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+
+TOUR 51 [solo]
+  SOREL <bifurcation>: la stabilité apparente masque une transformation des conditions
+
+TOUR 52 [silence]
+  —: [silence]
+
+TOUR 53 [solo]
+  SOREL <contrepoint>: la circularité du regard est ici rendue structurellement impossible
+
+TOUR 54 [duo]
+  BLAKE <bifurcation>: l’absence du corps empêche toute validation du point de vue
+  SOREL <contrepoint>: la proximité perceptive est une illusion produite
+
+TOUR 55 [duo]
+  SOREL <bifurcation>: le dispositif annule les distinctions qu’il semblait produire
+  BLAKE <bifurcation>: le fond diffus empêche toute stabilisation réflexive de l’image
+
+TOUR 56 [duo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+  SOREL <bifurcation>: la forme excède toujours ce qu’elle prétend être
+
+TOUR 57 [solo]
+  SOREL <contrepoint>: le sujet n’est pas absent, il est rendu inopérant par le dispositif
+
+TOUR 58 [duo]
+  SOREL <bifurcation>: tu continues à parler de miroir, alors que rien ici ne remplit les conditions du reflet
+  BLAKE <bifurcation>: le dispositif organise une séparation fonctionnelle entre perception et identification
+
+TOUR 59 [duo]
+  SOREL <contrepoint>: l’identification fonctionne comme une opération toujours incomplète
+  BLAKE <bifurcation>: le point de vue agit sur l’image sans jamais pouvoir y prendre place
+
+TOUR 60 [duo]
+  SOREL <contrepoint>: le flou n’est pas un défaut, c’est la condition même de ce qui apparaît
+  BLAKE <interruption>: le dispositif fonctionne. c’est déjà beaucoup
+
+TOUR 61 [duo]
+  SOREL <contestation>: l’origine est neutralisée par la logique du dispositif
+  BLAKE <écho>: la perception est contrainte par une organisation qui la dépasse
+
+TOUR 62 [solo]
+  SOREL <contrepoint>: la condition de vision implique une perte préalable de présence
+
+TOUR 63 [solo]
+  SOREL <bifurcation>: la transparence supposée est ici structurellement impossible
+
+TOUR 64 [solo]
+  SOREL <prolongement>: il n’y a jamais eu de point extérieur à ce dispositif
+
+TOUR 65 [duo]
+  SOREL <bifurcation>: la distinction ne disparaît pas ; elle cesse simplement de produire ses effets
+  BLAKE <bifurcation>: aucune position d’observation ne reste suffisamment stable pour devenir un point de référence
+
+TOUR 66 [solo]
+  BLAKE <bifurcation>: l’image maintient sa cohérence en excluant toute inscription du sujet
+
+TOUR 67 [silence]
+  —: [silence]
+
+TOUR 68 [solo]
+  BLAKE <prolongement>: le système fonctionne sans produire de retour exploitable sur l’observateur
+
+TOUR 69 [duo]
+  BLAKE <prolongement>: le dispositif maintient une séparation opératoire entre ce qui est perçu et ce qui perçoit
+  SOREL <contrepoint>: la représentation suppose ici l’effacement de celui qui regarde
+
+TOUR 70 [duo]
+  BLAKE <prolongement>: le dispositif stabilise une absence comme condition de visibilité
+  SOREL <interruption>: nous avons perdu le fil, semble-t-il
+
+TOUR 71 [duo]
+  BLAKE <bifurcation>: le système empêche toute correspondance directe entre regard et image
+  SOREL <interruption>: la critique ne trouve plus de point d’appui
+
+TOUR 72 [solo]
+  BLAKE <bifurcation>: le système génère une image indépendante de toute validation subjective
+
+TOUR 73 [duo]
+  BLAKE <prolongement>: le dispositif configure une expérience où le sujet ne peut pas apparaître comme tel
+  SOREL <contrepoint>: le dispositif interdit le retour exact vers la position qui l’a produit
+
+TOUR 74 [duo]
+  BLAKE <prolongement>: le dispositif maintient une tension constante entre présence et absence
+  SOREL <contrepoint>: la coïncidence est annulée par le fonctionnement du dispositif
+
+TOUR 75 [duo]
+  SOREL <contestation>: l’appropriation est neutralisée par la structure du dispositif
+  BLAKE <bifurcation>: l’image dépend d’un point de vue qui ne peut pas s’y intégrer
+
+TOUR 76 [solo]
+  BLAKE <interruption>: tout est en place, sauf l’essentiel
+
+TOUR 77 [silence]
+  —: [silence]
+
+TOUR 78 [duo]
+  SOREL <bifurcation>: la présence visible suppose la suppression de ce qui devrait la garantir
+  BLAKE <bifurcation>: l’image ne permet aucune appropriation du point de vue
+
+TOUR 79 [solo]
+  BLAKE <interruption>: le système semble avoir oublié la question
+
+TOUR 80 [duo]
+  BLAKE <prolongement>: l’image fonctionne sans jamais se stabiliser dans une forme définitive
+  SOREL <contrepoint>: la visibilité repose ici sur une exclusion constitutive du sujet
